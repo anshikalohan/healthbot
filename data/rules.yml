@@ -1,0 +1,64 @@
+version: "3.1"
+
+rules:
+
+
+- rule: Handle login choice
+  steps:
+  - intent: login 
+  - action: utter_login
+
+- rule: Handle guest choice
+  steps:
+  - intent: guest_continue 
+  - action: utter_guest
+
+- rule: Predict disease from symptoms
+  steps:
+  - intent: report_symptoms 
+  - action: action_report_symptoms
+
+- rule: Get disease information
+  steps:
+  - intent: ask_disease_info 
+  - action: action_get_disease_info
+
+- rule: Emergency contact
+  steps:
+  - intent: emergency_help 
+  - action: action_emergency_contact
+
+- rule: Healthcare nearby
+  steps:
+  - intent: nearby_healthcare 
+  - action: action_nearby_healthcare
+
+- rule: Get diet routine
+  steps:
+  - intent: get_diet 
+  - action: action_healthy_diet_routine
+
+- rule: Get healthy daily health habits
+  steps:
+  - intent: daily_health_habits 
+  - action: action_daily_health_habits
+
+- rule: Say goodbye anytime the user says goodbye
+  steps:
+  - intent: goodbye
+  - action: utter_goodbye
+
+- rule: Handle out of scope queries
+  steps:
+  - intent: out_of_scope
+  - action: utter_out_of_scope
+
+- rule: Financial aid query
+  steps:
+    - intent: financial_aid
+    - action: action_financial_aid
+
+- rule: Health insurance info query
+  steps:
+    - intent: health_insurance_info
+    - action: action_health_insurance_info

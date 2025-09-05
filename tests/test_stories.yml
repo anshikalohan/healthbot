@@ -1,0 +1,48 @@
+version: "3.0"
+
+stories:
+- story: test greet and set language
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - action: utter_ask_language
+  - intent: select_language
+    user: "Hindi"
+  - action: action_set_language
+  - action: utter_greet
+
+- story: test predict disease from symptoms
+  steps:
+  - intent: predict_disease_from_symptoms
+    user: "I have fever and headache"
+  - action: action_report_symptoms
+
+- story: test get disease info
+  steps:
+  - intent: get_disease_symptoms
+    user: "What are the symptoms of dengue?"
+  - action: action_get_disease_info
+
+- story: test precautions for disease
+  steps:
+  - intent: precautions_for_disease
+    user: "What precautions should I take for malaria?"
+  - action: action_precautions_for_disease
+
+- story: test medications for disease
+  steps:
+  - intent: medications_for_disease
+    user: "Suggest medicines for typhoid"
+  - action: action_medications_for_disease
+
+- story: test emergency contact
+  steps:
+  - intent: emergency_contact
+    user: "Call ambulance"
+  - action: action_emergency_contact
+
+- story: test vaccination schedule
+  steps:
+  - intent: get_vaccination_schedule
+    user: "Give me my vaccination schedule"
+  - action: action_get_vaccination_schedule

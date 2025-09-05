@@ -1,0 +1,2229 @@
+[
+  {
+    "disease": "Abscess",
+    "symptoms": "A painful, pus-filled lump under the skin, redness, swelling, and warmth around the area.",
+    "home_remedies": "Apply a warm compress to the area to help it drain, and keep the area clean.",
+    "precautions": "Practice good hygiene, avoid squeezing or picking at the abscess, and keep small cuts and scrapes clean."
+  },
+  {
+    "disease": "Athlete's Foot",
+    "symptoms": "Itchy, scaly rash, redness, and blisters between the toes or on the feet.",
+    "home_remedies": "Keep feet clean and dry, change socks daily, and use over-the-counter antifungal creams or powders.",
+    "precautions": "Wear clean, dry socks and well-ventilated shoes, and avoid walking barefoot in public places like locker rooms."
+  },
+  {
+    "disease": "Bronchiectasis",
+    "symptoms": "Chronic cough with thick mucus, shortness of breath, and recurring chest infections.",
+    "home_remedies": "Use a chest physiotherapy device as advised by a doctor to clear mucus, and drink plenty of fluids.",
+    "precautions": "Quit smoking, get vaccinated against the flu and pneumonia, and avoid exposure to pollutants."
+  },
+  {
+    "disease": "Cellulitis",
+    "symptoms": "Red, swollen, and painful area of skin that is warm to the touch, often spreading rapidly.",
+    "home_remedies": "Keep the affected limb elevated, and apply a cool compress to reduce swelling and pain.",
+    "precautions": "Keep skin clean and moisturized to prevent cracks, and treat any cuts or scrapes immediately."
+  },
+  {
+    "disease": "Chickenpox",
+    "symptoms": "Itchy, blister-like rash, fever, fatigue, and loss of appetite.",
+    "home_remedies": "Apply calamine lotion to soothe the itch, take lukewarm baths with oatmeal, and stay hydrated.",
+    "precautions": "Get vaccinated, and avoid close contact with infected individuals until all blisters have crusted over."
+  },
+  {
+    "disease": "Cholera",
+    "symptoms": "Severe, watery diarrhea and vomiting, leading to dehydration.",
+    "home_remedies": "Drink plenty of oral rehydration solution (ORS) to replace lost fluids.",
+    "precautions": "Drink and use safe water, wash hands with soap and water frequently, and cook food thoroughly."
+  },
+  {
+    "disease": "Diphtheria",
+    "symptoms": "Sore throat, fever, and a thick coating on the back of the throat.",
+    "home_remedies": "Rest and drink fluids.",
+    "precautions": "Get vaccinated as part of a routine childhood immunization schedule."
+  },
+  {
+    "disease": "Ebola",
+    "symptoms": "Fever, severe headache, muscle pain, and vomiting.",
+    "home_remedies": "Seek immediate medical attention and follow strict isolation protocols.",
+    "precautions": "Avoid contact with infected individuals, and practice good hygiene."
+  },
+  {
+    "disease": "Giardiasis",
+    "symptoms": "Diarrhea, gas, stomach cramps, and nausea.",
+    "home_remedies": "Stay hydrated with water and electrolyte solutions, and eat bland foods.",
+    "precautions": "Wash hands with soap and water after using the bathroom, and avoid drinking untreated water from streams or lakes."
+  },
+  {
+    "disease": "Gonorrhea",
+    "symptoms": "Painful urination, and abnormal discharge from the penis or vagina.",
+    "home_remedies": "Seek immediate medical attention for antibiotic treatment.",
+    "precautions": "Use condoms during sexual activity, and get tested regularly if you are sexually active."
+  },
+  {
+    "disease": "Hepatitis A",
+    "symptoms": "Fatigue, nausea, abdominal pain, and dark urine.",
+    "home_remedies": "Rest, eat a healthy diet, and avoid alcohol.",
+    "precautions": "Get vaccinated, wash hands after using the bathroom and before preparing food, and avoid contaminated food or water."
+  },
+  {
+    "disease": "Hepatitis B",
+    "symptoms": "Fever, fatigue, and abdominal pain.",
+    "home_remedies": "Rest and avoid alcohol.",
+    "precautions": "Get vaccinated, use condoms during sex, and do not share needles or personal hygiene items."
+  },
+  {
+    "disease": "Hepatitis C",
+    "symptoms": "Fatigue, fever, and jaundice (yellowing of the skin and eyes).",
+    "home_remedies": "Rest and avoid alcohol.",
+    "precautions": "Do not share needles, and use condoms during sex."
+  },
+  {
+    "disease": "Herpes (Genital)",
+    "symptoms": "Pain, itching, and sores on the genitals or anus.",
+    "home_remedies": "Keep the affected area clean and dry, and use over-the-counter pain relievers.",
+    "precautions": "Use condoms during sexual activity, and avoid sexual contact when sores are present."
+  },
+  {
+    "disease": "HIV/AIDS",
+    "symptoms": "Fever, fatigue, and swollen lymph nodes.",
+    "home_remedies": "Follow a doctor's treatment plan and maintain a healthy lifestyle.",
+    "precautions": "Use condoms during sex and avoid sharing needles."
+  },
+  {
+    "disease": "Inflammatory Bowel Disease (IBD)",
+    "symptoms": "Abdominal pain, severe diarrhea, weight loss, and fatigue.",
+    "home_remedies": "Follow a doctor-prescribed diet, manage stress, and stay hydrated.",
+    "precautions": "Work with a healthcare professional to create a personalized treatment plan."
+  },
+  {
+    "disease": "Kawasaki Disease",
+    "symptoms": "High fever, red rash, swollen lymph nodes, and red eyes.",
+    "home_remedies": "Seek immediate medical attention.",
+    "precautions": "No specific prevention is known, but early diagnosis and treatment are key."
+  },
+  {
+    "disease": "Lyme Disease",
+    "symptoms": "Bull's-eye rash, fever, fatigue, and joint pain.",
+    "home_remedies": "Seek medical attention immediately for antibiotic treatment.",
+    "precautions": "Use insect repellent, wear long sleeves and pants in wooded areas, and check for ticks after being outdoors."
+  },
+  {
+    "disease": "Measles",
+    "symptoms": "High fever, cough, runny nose, and rash.",
+    "home_remedies": "Rest, stay hydrated, and use a humidifier to ease the cough.",
+    "precautions": "Get vaccinated, and avoid contact with infected individuals."
+  },
+  {
+    "disease": "Meningitis",
+    "symptoms": "Fever, headache, stiff neck, and sensitivity to light.",
+    "home_remedies": "Seek immediate medical attention.",
+    "precautions": "Get vaccinated, practice good hygiene, and avoid close contact with infected individuals."
+  },
+  {
+    "disease": "Mumps",
+    "symptoms": "Swollen, painful salivary glands, fever, and headache.",
+    "home_remedies": "Rest, apply a warm or cool compress to the swollen glands, and drink plenty of fluids.",
+    "precautions": "Get vaccinated."
+  },
+  {
+    "disease": "Norovirus",
+    "symptoms": "Diarrhea, vomiting, nausea, and stomach cramps.",
+    "home_remedies": "Stay hydrated with water and electrolyte drinks, and eat bland foods.",
+    "precautions": "Wash hands thoroughly, especially after using the bathroom, and clean and disinfect contaminated surfaces."
+  },
+  {
+    "disease": "Pertussis (Whooping Cough)",
+    "symptoms": "Severe coughing fits that end with a high-pitched \"whoop\" sound.",
+    "home_remedies": "Rest, drink plenty of fluids, and use a humidifier.",
+    "precautions": "Get vaccinated, and avoid close contact with infected individuals."
+  },
+  {
+    "disease": "Polio",
+    "symptoms": "Fever, fatigue, and muscle pain.",
+    "home_remedies": "Rest and manage symptoms as directed by a doctor.",
+    "precautions": "Get vaccinated against polio."
+  },
+  {
+    "disease": "Ringworm",
+    "symptoms": "Itchy, red, circular rash with raised edges.",
+    "home_remedies": "Use an over-the-counter antifungal cream or lotion, and keep the affected area clean and dry.",
+    "precautions": "Avoid sharing towels, clothing, or athletic equipment, and keep your skin clean and dry."
+  },
+  {
+    "disease": "Rubella (German Measles)",
+    "symptoms": "Mild fever, rash, and swollen glands behind the ears.",
+    "home_remedies": "Rest and drink fluids.",
+    "precautions": "Get vaccinated."
+  },
+  {
+    "disease": "Salmonella",
+    "symptoms": "Diarrhea, fever, and stomach cramps.",
+    "home_remedies": "Stay hydrated with water and electrolyte drinks.",
+    "precautions": "Cook poultry and eggs thoroughly, wash hands after handling raw meat, and avoid cross-contamination in the kitchen."
+  },
+  {
+    "disease": "Scabies",
+    "symptoms": "Intense itching and a pimple-like rash.",
+    "home_remedies": "Wash all clothing, bedding, and towels in hot water, and use a doctor-prescribed scabicide lotion.",
+    "precautions": "Avoid direct skin-to-skin contact with infected individuals."
+  },
+  {
+    "disease": "Shigellosis",
+    "symptoms": "Diarrhea (often bloody), fever, and stomach cramps.",
+    "home_remedies": "Stay hydrated and get plenty of rest.",
+    "precautions": "Wash hands thoroughly, especially after using the bathroom, and avoid swimming in untreated water."
+  },
+  {
+    "disease": "Streptococcus (Group A)",
+    "symptoms": "Sore throat, fever, and rash.",
+    "home_remedies": "Gargle with salt water, drink warm liquids, and rest.",
+    "precautions": "Wash hands frequently, and avoid sharing food and drinks."
+  },
+  {
+    "disease": "Tetanus",
+    "symptoms": "Muscle spasms, stiffness, and difficulty swallowing.",
+    "home_remedies": "Seek immediate medical attention.",
+    "precautions": "Get vaccinated, and clean any deep or puncture wounds immediately."
+  },
+  {
+    "disease": "Typhoid Fever",
+    "symptoms": "High fever, weakness, stomach pain, and headache.",
+    "home_remedies": "Drink plenty of fluids, and get plenty of rest.",
+    "precautions": "Get vaccinated before traveling to high-risk areas, and drink safe, treated water."
+  },
+  {
+    "disease": "Varicella-Zoster Virus (VZV)",
+    "symptoms": "Fever, headache, and a painful, blister-like rash.",
+    "home_remedies": "Use over-the-counter pain relievers and apply a cool compress to the rash.",
+    "precautions": "Get vaccinated against chickenpox, which can prevent shingles later in life."
+  },
+  {
+    "disease": "Yellow Fever",
+    "symptoms": "Fever, muscle aches, and vomiting.",
+    "home_remedies": "Rest, and stay hydrated.",
+    "precautions": "Get vaccinated before traveling to high-risk areas, and use mosquito repellent."
+  },
+  {
+    "disease": "Acromegaly",
+    "symptoms": "Enlarged hands and feet, facial features, and internal organs.",
+    "home_remedies": "Follow a doctor's treatment plan, which may include medication or surgery.",
+    "precautions": "There is no known way to prevent it."
+  },
+  {
+    "disease": "Anorexia Nervosa",
+    "symptoms": "Refusal to maintain a healthy body weight, intense fear of gaining weight, and a distorted body image.",
+    "home_remedies": "Seek professional help from a therapist and nutritionist.",
+    "precautions": "Develop a positive body image and self-esteem, and seek help if you notice unhealthy eating behaviors."
+  },
+  {
+    "disease": "Bulimia Nervosa",
+    "symptoms": "Episodes of binge eating followed by self-induced vomiting or other compensatory behaviors.",
+    "home_remedies": "Seek professional help from a therapist and nutritionist.",
+    "precautions": "Develop a healthy relationship with food, and avoid dieting fads."
+  },
+  {
+    "disease": "Bipolar Disorder",
+    "symptoms": "Extreme mood swings, including emotional highs (mania) and lows (depression).",
+    "home_remedies": "Maintain a consistent sleep schedule, and manage stress.",
+    "precautions": "Work closely with a healthcare professional, and take medication as prescribed."
+  },
+  {
+    "disease": "Body Dysmorphic Disorder (BDD)",
+    "symptoms": "Preoccupation with a perceived flaw in physical appearance.",
+    "home_remedies": "Seek professional help from a therapist.",
+    "precautions": "Develop a positive self-image, and avoid comparing yourself to others."
+  },
+  {
+    "disease": "Chronic Fatigue Syndrome",
+    "symptoms": "Extreme fatigue not relieved by rest, post-exertional malaise.",
+    "home_remedies": "Pace your activities, prioritize rest, and maintain a consistent sleep schedule.",
+    "precautions": "Follow a healthy diet, manage stress, and seek professional medical guidance."
+  },
+  {
+    "disease": "Dementia",
+    "symptoms": "Memory loss, communication difficulties, and impaired judgment.",
+    "home_remedies": "Engage in memory-enhancing activities, and maintain a social life.",
+    "precautions": "Simplify daily tasks, create a predictable routine, and seek professional care and support."
+  },
+  {
+    "disease": "Encephalitis",
+    "symptoms": "Fever, headache, confusion, and seizures.",
+    "home_remedies": "Seek immediate medical attention.",
+    "precautions": "Get vaccinated against preventable diseases, and use mosquito repellent."
+  },
+  {
+    "disease": "Epilepsy",
+    "symptoms": "Recurrent, unprovoked seizures.",
+    "home_remedies": "Manage stress, get adequate sleep, and avoid alcohol.",
+    "precautions": "Take medication as prescribed, and avoid triggers if known."
+  },
+  {
+    "disease": "Insomnia",
+    "symptoms": "Difficulty falling or staying asleep, or waking up too early and being unable to get back to sleep.",
+    "home_remedies": "Maintain a regular sleep schedule, create a relaxing bedtime routine, and avoid caffeine and alcohol before bed.",
+    "precautions": "Practice good sleep hygiene, get regular exercise (but not close to bedtime), and create a comfortable sleep environment."
+  },
+  {
+    "disease": "Lupus",
+    "symptoms": "Fatigue, joint pain, and a butterfly-shaped rash on the face.",
+    "home_remedies": "Avoid sun exposure, manage stress, and eat a balanced diet.",
+    "precautions": "Work with a healthcare professional to manage symptoms and avoid triggers."
+  },
+  {
+    "disease": "Multiple Sclerosis (MS)",
+    "symptoms": "Numbness, tingling, and muscle weakness.",
+    "home_remedies": "Maintain a healthy diet and exercise regimen, and manage stress.",
+    "precautions": "Work with a medical team to create a personalized treatment plan."
+  },
+  {
+    "disease": "Narcolepsy",
+    "symptoms": "Excessive daytime sleepiness and sudden sleep attacks.",
+    "home_remedies": "Take short, scheduled naps, and maintain a regular sleep schedule.",
+    "precautions": "Avoid long drives and other activities where a sudden sleep attack could be dangerous."
+  },
+  {
+    "disease": "OCD (Obsessive-Compulsive Disorder)",
+    "symptoms": "Unwanted, intrusive thoughts and repetitive behaviors.",
+    "home_remedies": "Practice mindfulness and deep breathing exercises, and engage in hobbies.",
+    "precautions": "Seek professional help from a therapist, and consider medication as a treatment option."
+  },
+  {
+    "disease": "Parkinson's Disease",
+    "symptoms": "Tremors, slow movement, and stiffness.",
+    "home_remedies": "Engage in regular physical therapy and exercise, and eat a healthy diet.",
+    "precautions": "Work with a healthcare team to create a comprehensive treatment plan, and make home modifications to prevent falls."
+  },
+  {
+    "disease": "Post-Traumatic Stress Disorder (PTSD)",
+    "symptoms": "Flashbacks, nightmares, and severe anxiety after a traumatic event.",
+    "home_remedies": "Seek professional therapy, find a support group, and practice relaxation techniques.",
+    "precautions": "Avoid triggers, build a strong support system, and practice self-care."
+  },
+  {
+    "disease": "Schizophrenia",
+    "symptoms": "Hallucinations, delusions, and disordered thinking.",
+    "home_remedies": "Follow a doctor's treatment plan, and maintain a stable routine.",
+    "precautions": "Seek professional help immediately if symptoms appear, and build a strong support system."
+  },
+  {
+    "disease": "Tourette's Syndrome",
+    "symptoms": "Involuntary tics or vocalizations.",
+    "home_remedies": "Find a supportive community, and manage stress.",
+    "precautions": "Work with a doctor to find a treatment plan, and use relaxation techniques to help manage tics."
+  },
+  {
+    "disease": "Vertigo",
+    "symptoms": "A sensation of spinning or feeling off-balance.",
+    "home_remedies": "Lie down in a quiet, dark room, and avoid sudden head movements.",
+    "precautions": "Move slowly and deliberately, avoid triggers, and perform specific head maneuvers as advised by a doctor."
+  },
+  {
+    "disease": "Alopecia Areata",
+    "symptoms": "Patches of hair loss on the scalp or body.",
+    "home_remedies": "Manage stress, and avoid triggers if known.",
+    "precautions": "There is no known way to prevent it, but a dermatologist can provide treatment options."
+  },
+  {
+    "disease": "Anemia (Iron-Deficiency)",
+    "symptoms": "Fatigue, weakness, pale skin, and shortness of breath.",
+    "home_remedies": "Eat a diet rich in iron (e.g., red meat, beans, leafy greens) and vitamin C to aid absorption.",
+    "precautions": "Eat a balanced diet with iron-rich foods, and consult a doctor if you have symptoms."
+  },
+  {
+    "disease": "Astigmatism",
+    "symptoms": "Blurred vision, headaches, and eye strain.",
+    "home_remedies": "Use prescription glasses or contact lenses, and take regular breaks from screen time.",
+    "precautions": "Visit an eye doctor for regular checkups to monitor vision changes."
+  },
+  {
+    "disease": "Cataracts",
+    "symptoms": "Cloudy or blurry vision, sensitivity to light, and difficulty seeing at night.",
+    "home_remedies": "Protect your eyes from the sun with UV-blocking sunglasses, and eat a healthy diet rich in antioxidants.",
+    "precautions": "Wear sunglasses, quit smoking, and manage other health conditions like diabetes."
+  },
+  {
+    "disease": "Glaucoma",
+    "symptoms": "Often no early symptoms, but can cause a gradual loss of peripheral vision.",
+    "home_remedies": "Follow a doctor's prescribed treatment plan, which may include eye drops.",
+    "precautions": "Get regular eye exams, especially after age 40 or if you have a family history."
+  },
+  {
+    "disease": "Hearing Loss",
+    "symptoms": "Difficulty understanding speech, asking people to repeat themselves, and ringing in the ears (tinnitus).",
+    "home_remedies": "Use hearing aids or other assistive devices.",
+    "precautions": "Wear hearing protection in noisy environments, and avoid loud music or sounds."
+  },
+  {
+    "disease": "Macular Degeneration",
+    "symptoms": "Gradual loss of central vision, and blurred or distorted vision.",
+    "home_remedies": "Eat a diet rich in leafy greens, and protect your eyes from the sun.",
+    "precautions": "Don't smoke, maintain a healthy weight, and eat a nutritious diet."
+  },
+  {
+    "disease": "Strep Throat",
+    "symptoms": "Sudden sore throat, pain when swallowing, fever, and red spots on the roof of the mouth.",
+    "home_remedies": "Gargle with salt water, drink warm liquids, and get plenty of rest.",
+    "precautions": "Wash hands frequently, avoid sharing food and drinks, and see a doctor for diagnosis and treatment."
+  },
+  {
+    "disease": "Tonsillitis",
+    "symptoms": "Swollen, painful tonsils, sore throat, and difficulty swallowing.",
+    "home_remedies": "Gargle with salt water, drink warm liquids, and use over-the-counter pain relievers.",
+    "precautions": "Wash hands frequently and avoid close contact with infected individuals."
+  },
+  {
+    "disease": "Sinusitis",
+    "symptoms": "Inflammation of the sinuses, causing facial pain, pressure, and a stuffy nose.",
+    "home_remedies": "Use a saline nasal spray, inhale steam, and apply a warm compress to your face.",
+    "precautions": "Stay hydrated, use a humidifier, and avoid irritants like smoke and allergens."
+  },
+  {
+    "disease": "Bronchitis",
+    "symptoms": "Inflammation of the bronchial tubes, leading to a persistent cough with mucus.",
+    "home_remedies": "Rest, drink plenty of fluids, and use a humidifier.",
+    "precautions": "Avoid smoking and exposure to secondhand smoke, and get a flu vaccine."
+  },
+  {
+    "disease": "Pneumonia",
+    "symptoms": "Cough, fever, difficulty breathing, and chest pain.",
+    "home_remedies": "Get plenty of rest, drink fluids, and use a humidifier.",
+    "precautions": "Get vaccinated against flu and pneumococcal disease, wash hands frequently, and avoid smoking."
+  },
+  {
+    "disease": "COPD (Chronic Obstructive Pulmonary Disease)",
+    "symptoms": "Shortness of breath, chronic cough, and wheezing.",
+    "home_remedies": "Quit smoking, and use a bronchodilator as prescribed.",
+    "precautions": "Avoid smoking and exposure to air pollution, and get regular exercise."
+  },
+  {
+    "disease": "Cystic Fibrosis",
+    "symptoms": "Persistent cough with thick mucus, and frequent lung infections.",
+    "home_remedies": "Follow a treatment plan from a healthcare professional, and engage in regular physical activity.",
+    "precautions": "Work closely with a medical team, and practice good hygiene to prevent infections."
+  },
+  {
+    "disease": "Heart Failure",
+    "symptoms": "Shortness of breath, fatigue, and swelling in the legs, ankles, and feet.",
+    "home_remedies": "Follow a low-sodium diet, and manage fluid intake.",
+    "precautions": "Maintain a heart-healthy lifestyle, and manage underlying conditions like high blood pressure and diabetes."
+  },
+  {
+    "disease": "Arrhythmia",
+    "symptoms": "A sensation of a fluttering heart, a racing heart, or a slow heartbeat.",
+    "home_remedies": "Avoid caffeine, alcohol, and stress, and maintain a healthy lifestyle.",
+    "precautions": "Manage underlying conditions, and avoid triggers."
+  },
+  {
+    "disease": "High Blood Pressure (Hypertension)",
+    "symptoms": "Often has no symptoms, but can lead to headaches or dizziness in severe cases.",
+    "home_remedies": "Follow a low-sodium diet, exercise regularly, and manage stress.",
+    "precautions": "Maintain a healthy weight, limit alcohol intake, avoid smoking, and get regular checkups."
+  },
+  {
+    "disease": "High Cholesterol",
+    "symptoms": "No symptoms.",
+    "home_remedies": "Eat a heart-healthy diet low in saturated and trans fats, and exercise regularly.",
+    "precautions": "Maintain a healthy weight, limit consumption of fatty foods, and avoid smoking."
+  },
+  {
+    "disease": "Type 1 Diabetes",
+    "symptoms": "Increased thirst, frequent urination, and unexplained weight loss.",
+    "home_remedies": "Monitor blood sugar levels, and follow a doctor's medication plan.",
+    "precautions": "There is no known way to prevent it, but management is key."
+  },
+  {
+    "disease": "Type 2 Diabetes",
+    "symptoms": "Increased thirst, frequent urination, fatigue, and blurry vision.",
+    "home_remedies": "Manage blood sugar with diet and exercise, and follow a healthcare provider's medication plan.",
+    "precautions": "Maintain a healthy weight, eat a balanced diet, and get regular physical activity."
+  },
+  {
+    "disease": "Gastroesophageal Reflux Disease (GERD)",
+    "symptoms": "Frequent heartburn, chest pain, and difficulty swallowing.",
+    "home_remedies": "Eat smaller, more frequent meals; avoid trigger foods; and don’t lie down immediately after eating.",
+    "precautions": "Maintain a healthy weight, elevate the head of your bed, and avoid smoking and alcohol."
+  },
+  {
+    "disease": "Celiac Disease",
+    "symptoms": "Digestive issues, bloating, abdominal pain, and fatigue after eating gluten.",
+    "home_remedies": "Follow a strict gluten-free diet.",
+    "precautions": "Read food labels carefully, and be aware of cross-contamination in kitchens."
+  },
+  {
+    "disease": "Crohn's Disease",
+    "symptoms": "Abdominal pain, severe diarrhea, fatigue, weight loss.",
+    "home_remedies": "Identify and avoid trigger foods, manage stress, and stay hydrated.",
+    "precautions": "Work with a doctor to create a diet plan, and take medication as prescribed."
+  },
+  {
+    "disease": "Ulcerative Colitis",
+    "symptoms": "Abdominal pain, bloody diarrhea, and weight loss.",
+    "home_remedies": "Identify and avoid trigger foods, and stay hydrated.",
+    "precautions": "Consult with a healthcare professional for a treatment plan, and avoid smoking."
+  },
+  {
+    "disease": "Lactose Intolerance",
+    "symptoms": "Bloating, gas, and diarrhea after consuming dairy products.",
+    "home_remedies": "Avoid or limit dairy products, or use a lactase enzyme supplement.",
+    "precautions": "Read food labels for hidden dairy, and try lactose-free alternatives."
+  },
+  {
+    "disease": "Cirrhosis",
+    "symptoms": "Fatigue, nausea, loss of appetite, and jaundice.",
+    "home_remedies": "Avoid alcohol, and maintain a healthy weight.",
+    "precautions": "Limit alcohol consumption, and get vaccinated against hepatitis B."
+  },
+  {
+    "disease": "Gallstones",
+    "symptoms": "Sudden, intense pain in the upper right abdomen, nausea, and vomiting.",
+    "home_remedies": "Eat a low-fat diet, and maintain a healthy weight.",
+    "precautions": "Eat a healthy diet, and avoid rapid weight loss."
+  },
+  {
+    "disease": "Chronic Kidney Disease (CKD)",
+    "symptoms": "Fatigue, swelling in the ankles and feet, and changes in urination.",
+    "home_remedies": "Follow a doctor-prescribed diet, and manage blood pressure and blood sugar.",
+    "precautions": "Maintain a healthy weight, exercise regularly, and avoid smoking."
+  },
+  {
+    "disease": "Kidney Stones",
+    "symptoms": "Severe pain in the back or side, nausea, vomiting, and blood in the urine.",
+    "home_remedies": "Drink plenty of water to flush out the stones, and use over-the-counter pain relievers.",
+    "precautions": "Stay hydrated with water, limit sodium and animal protein intake, and avoid excessive consumption of oxalate-rich foods."
+  },
+  {
+    "disease": "Gout",
+    "symptoms": "Sudden, severe attacks of pain, swelling, and redness in a joint, often the big toe.",
+    "home_remedies": "Rest the affected joint, apply a cold compress, and drink plenty of water.",
+    "precautions": "Avoid foods high in purines (e.g., red meat, shellfish, alcohol), stay hydrated, and maintain a healthy weight."
+  },
+  {
+    "disease": "Osteoporosis",
+    "symptoms": "Bone weakness leading to fractures.",
+    "home_remedies": "Eat a diet rich in calcium and vitamin D, and engage in weight-bearing exercises.",
+    "precautions": "Quit smoking, limit alcohol, and prevent falls by removing household hazards."
+  },
+  {
+    "disease": "Rheumatoid Arthritis",
+    "symptoms": "Pain, swelling, and stiffness in the joints, often affecting both sides of the body.",
+    "home_remedies": "Gentle exercise, applying heat or cold, and using assistive devices.",
+    "precautions": "Eat an anti-inflammatory diet, manage stress, and avoid smoking."
+  },
+  {
+    "disease": "Scoliosis",
+    "symptoms": "Sideways curvature of the spine.",
+    "home_remedies": "Perform specific exercises and stretches to strengthen core muscles.",
+    "precautions": "Maintain good posture, and seek professional care from a physical therapist."
+  },
+  {
+    "disease": "Bursitis",
+    "symptoms": "Pain and swelling around a joint, especially the shoulder, elbow, or hip.",
+    "home_remedies": "Rest the joint, apply ice, and avoid activities that aggravate the condition.",
+    "precautions": "Warm up before exercise, use proper technique during physical activity, and avoid prolonged pressure on a single joint."
+  },
+  {
+    "disease": "Tendinitis",
+    "symptoms": "Pain and tenderness in a tendon, such as the elbow (tennis elbow) or shoulder (rotator cuff).",
+    "home_remedies": "Rest the affected tendon, apply ice, and use a brace or splint if necessary.",
+    "precautions": "Avoid repetitive movements, use proper form during exercise or sports, and warm up before activity."
+  },
+  {
+    "disease": "Carpal Tunnel Syndrome",
+    "symptoms": "Numbness, tingling, or weakness in the hand and arm.",
+    "home_remedies": "Wear a wrist brace, perform gentle hand stretches, and take frequent breaks from repetitive hand motions.",
+    "precautions": "Practice good posture, use an ergonomic keyboard and mouse, and avoid repetitive wrist motions."
+  },
+  {
+    "disease": "Fibromyalgia",
+    "symptoms": "Widespread musculoskeletal pain, fatigue, sleep and memory problems.",
+    "home_remedies": "Regular, low-impact exercise, stress reduction techniques, and maintaining a regular sleep schedule.",
+    "precautions": "Pace your activities, find a support group, and explore alternative therapies like acupuncture or massage."
+  },
+  {
+    "disease": "Endometriosis",
+    "symptoms": "Painful periods, chronic pelvic pain, and pain during intercourse.",
+    "home_remedies": "Use a heating pad, engage in light exercise, and manage stress.",
+    "precautions": "Consult with a healthcare professional to create a personalized pain management plan."
+  },
+  {
+    "disease": "Polycystic Ovary Syndrome (PCOS)",
+    "symptoms": "Irregular periods, excess hair growth, weight gain, and acne.",
+    "home_remedies": "Maintain a healthy weight, eat a balanced diet, and get regular physical activity.",
+    "precautions": "Manage your lifestyle to reduce insulin resistance and inflammation."
+  },
+  {
+    "disease": "Erectile Dysfunction",
+    "symptoms": "Inability to achieve or maintain an erection.",
+    "home_remedies": "Maintain a healthy lifestyle, manage stress, and avoid smoking and excessive alcohol.",
+    "precautions": "Address underlying health issues like high blood pressure or diabetes, and seek medical advice."
+  },
+  {
+    "disease": "Prostate Cancer",
+    "symptoms": "Difficulty urinating, and pain or discomfort in the pelvic area.",
+    "home_remedies": "Maintain a healthy weight, and eat a diet rich in fruits and vegetables.",
+    "precautions": "Talk to your doctor about regular prostate exams, especially if you are over 50."
+  },
+  {
+    "disease": "Benign Prostatic Hyperplasia (BPH)",
+    "symptoms": "Frequent, urgent need to urinate, and a weak urine stream.",
+    "home_remedies": "Limit fluid intake before bed, and avoid caffeine and alcohol.",
+    "precautions": "Maintain a healthy lifestyle, and see a doctor for evaluation and treatment."
+  },
+  {
+    "disease": "Kidney Infection",
+    "symptoms": "Fever, back pain, and painful urination.",
+    "home_remedies": "Drink plenty of water, and use a heating pad on your back.",
+    "precautions": "Drink plenty of water, and treat urinary tract infections promptly to prevent them from spreading to the kidneys."
+  },
+  {
+    "disease": "Urinary Incontinence",
+    "symptoms": "Involuntary leakage of urine.",
+    "home_remedies": "Perform Kegel exercises to strengthen pelvic floor muscles, and manage fluid intake.",
+    "precautions": "Maintain a healthy weight, and practice bladder training exercises."
+  },
+  {
+    "disease": "Osteomyelitis",
+    "symptoms": "Fever, bone pain, and swelling in the affected area.",
+    "home_remedies": "Rest the affected area, and apply a cool compress to reduce swelling.",
+    "precautions": "Clean and disinfect any open wounds, and seek medical attention for deep or puncture wounds."
+  },
+  {
+    "disease": "Sepsis",
+    "symptoms": "Fever, rapid heart rate, confusion, and difficulty breathing.",
+    "home_remedies": "Seek immediate medical attention.",
+    "precautions": "Practice good hygiene, and get vaccinated against preventable infectious diseases."
+  },
+  {
+    "disease": "Toxic Shock Syndrome (TSS)",
+    "symptoms": "High fever, a rash that resembles a sunburn, and low blood pressure.",
+    "home_remedies": "Seek immediate medical attention.",
+    "precautions": "Use tampons with the lowest absorbency necessary, and change them frequently."
+  },
+  {
+    "disease": "Listeriosis",
+    "symptoms": "Fever, muscle aches, and diarrhea.",
+    "home_remedies": "Cook food thoroughly, and avoid unpasteurized dairy products.",
+    "precautions": "Wash hands and food preparation surfaces frequently, and be cautious with deli meats and soft cheeses."
+  },
+  {
+    "disease": "Botulism",
+    "symptoms": "Difficulty swallowing, muscle weakness, and double vision.",
+    "home_remedies": "Seek immediate medical attention.",
+    "precautions": "Do not eat food from bulging or damaged cans, and avoid home-canned foods unless you are certain they were prepared safely."
+  },
+  {
+    "disease": "Schistosomiasis",
+    "symptoms": "Fever, chills, cough, and muscle aches after exposure to contaminated water.",
+    "home_remedies": "Seek medical attention for anti-parasitic treatment.",
+    "precautions": "Avoid swimming in or drinking untreated water in high-risk areas."
+  },
+  {
+    "disease": "Chagas Disease",
+    "symptoms": "Fever, body aches, rash, and swelling at the infection site.",
+    "home_remedies": "Seek medical attention for antiparasitic treatment.",
+    "precautions": "Use screens on windows and doors, and use insecticide to prevent triatomine bug bites."
+  },
+  {
+    "disease": "Leishmaniasis",
+    "symptoms": "Skin sores, fever, and weight loss.",
+    "home_remedies": "Seek medical attention for treatment.",
+    "precautions": "Use insect repellent, wear long sleeves and pants, and use a mosquito net."
+  },
+  {
+    "disease": "Trypanosomiasis (African Sleeping Sickness)",
+    "symptoms": "Fever, headaches, joint pain, and itching.",
+    "home_remedies": "Seek medical attention for antiparasitic treatment.",
+    "precautions": "Wear protective clothing, use insect repellent, and avoid walking through thick vegetation."
+  },
+  {
+    "disease": "Ascariasis",
+    "symptoms": "Stomach pain, nausea, and vomiting.",
+    "home_remedies": "Seek medical attention for anti-worm medication.",
+    "precautions": "Wash hands with soap and water after using the bathroom and before handling food, and wash and cook all vegetables thoroughly."
+  },
+  {
+    "disease": "Toxoplasmosis",
+    "symptoms": "Flu-like symptoms, fever, and muscle aches.",
+    "home_remedies": "Seek medical attention for antiparasitic treatment.",
+    "precautions": "Wash hands thoroughly after handling raw meat or gardening, and avoid changing cat litter boxes if pregnant."
+  },
+  {
+    "disease": "Cryptosporidiosis",
+    "symptoms": "Watery diarrhea, stomach cramps, and nausea.",
+    "home_remedies": "Stay hydrated, and rest.",
+    "precautions": "Avoid swallowing water from swimming pools, and wash hands thoroughly after using the bathroom."
+  },
+  {
+    "disease": "E. coli Infection",
+    "symptoms": "Severe stomach cramps, bloody diarrhea, and vomiting.",
+    "home_remedies": "Rest, and drink plenty of fluids to avoid dehydration.",
+    "precautions": "Cook meat thoroughly, wash produce, and avoid unpasteurized juices."
+  },
+  {
+    "disease": "Salmonella Infection",
+    "symptoms": "Diarrhea, fever, and stomach cramps.",
+    "home_remedies": "Stay hydrated with water and electrolyte drinks.",
+    "precautions": "Cook poultry and eggs thoroughly, wash hands after handling raw meat, and avoid cross-contamination in the kitchen."
+  },
+  {
+    "disease": "Shigellosis",
+    "symptoms": "Diarrhea (often bloody), fever, and stomach cramps.",
+    "home_remedies": "Stay hydrated and get plenty of rest.",
+    "precautions": "Wash hands thoroughly, especially after using the bathroom, and avoid swimming in untreated water."
+  },
+  {
+    "disease": "Norovirus",
+    "symptoms": "Diarrhea, vomiting, nausea, and stomach cramps.",
+    "home_remedies": "Stay hydrated with water and electrolyte drinks, and eat bland foods.",
+    "precautions": "Wash hands thoroughly, especially after using the bathroom, and clean and disinfect contaminated surfaces."
+  },
+  {
+    "disease": "Rotavirus",
+    "symptoms": "Severe watery diarrhea and vomiting, and fever.",
+    "home_remedies": "Stay hydrated with oral rehydration solution (ORS).",
+    "precautions": "Get vaccinated as a child, and wash hands frequently."
+  },
+  {
+    "disease": "Sepsis",
+    "symptoms": "Fever, rapid heart rate, confusion, and difficulty breathing.",
+    "home_remedies": "Seek immediate medical attention.",
+    "precautions": "Practice good hygiene, and get vaccinated against preventable infectious diseases."
+  },
+  {
+    "disease": "Dengue Fever",
+    "symptoms": "High fever, severe headache, joint and muscle pain, rash.",
+    "home_remedies": "Rest, drink plenty of fluids, and use acetaminophen for fever and pain.",
+    "precautions": "Use mosquito repellent, wear protective clothing, and eliminate stagnant water around your home."
+  },
+  {
+    "disease": "Malaria",
+    "symptoms": "Fever, chills, and flu-like illness.",
+    "home_remedies": "Seek immediate medical attention.",
+    "precautions": "Use mosquito nets, insect repellent, and take antimalarial medication as prescribed when traveling to high-risk areas."
+  },
+  {
+    "disease": "Zika Virus",
+    "symptoms": "Fever, rash, joint pain, and red eyes.",
+    "home_remedies": "Rest and drink plenty of fluids.",
+    "precautions": "Use mosquito repellent, and use condoms during sex to prevent transmission."
+  },
+  {
+    "disease": "Chikungunya",
+    "symptoms": "Fever, severe joint pain, muscle pain, and headache.",
+    "home_remedies": "Rest, drink fluids, and use over-the-counter pain relievers.",
+    "precautions": "Use mosquito repellent, and wear long sleeves and pants in areas with high mosquito activity."
+  },
+  {
+    "disease": "West Nile Virus",
+    "symptoms": "Fever, headache, body aches, and skin rash.",
+    "home_remedies": "Rest and drink plenty of fluids.",
+    "precautions": "Use insect repellent, and eliminate standing water around your home."
+  },
+  {
+    "disease": "Lyme Disease",
+    "symptoms": "Bull's-eye rash, fever, fatigue, and joint pain.",
+    "home_remedies": "Seek medical attention immediately for antibiotic treatment.",
+    "precautions": "Use insect repellent, wear long sleeves and pants in wooded areas, and check for ticks after being outdoors."
+  },
+  {
+    "disease": "Rocky Mountain Spotted Fever",
+    "symptoms": "High fever, headache, rash, and muscle pain.",
+    "home_remedies": "Seek immediate medical attention.",
+    "precautions": "Use insect repellent, and check for ticks after being outdoors."
+  },
+  {
+    "disease": "Measles",
+    "symptoms": "High fever, cough, runny nose, and rash.",
+    "home_remedies": "Rest, stay hydrated, and use a humidifier to ease the cough.",
+    "precautions": "Get vaccinated, and avoid contact with infected individuals."
+  },
+  {
+    "disease": "Mumps",
+    "symptoms": "Swollen, painful salivary glands, fever, and headache.",
+    "home_remedies": "Rest, apply a warm or cool compress to the swollen glands, and drink plenty of fluids.",
+    "precautions": "Get vaccinated."
+  },
+  {
+    "disease": "Rubella (German Measles)",
+    "symptoms": "Mild fever, rash, and swollen glands behind the ears.",
+    "home_remedies": "Rest and drink fluids.",
+    "precautions": "Get vaccinated."
+  },
+  {
+    "disease": "Polio",
+    "symptoms": "Fever, fatigue, and muscle pain.",
+    "home_remedies": "Rest and manage symptoms as directed by a doctor.",
+    "precautions": "Get vaccinated against polio."
+  },
+  {
+    "disease": "Whooping Cough (Pertussis)",
+    "symptoms": "Severe coughing fits that end with a high-pitched \"whoop\" sound.",
+    "home_remedies": "Rest, drink plenty of fluids, and use a humidifier.",
+    "precautions": "Get vaccinated, and avoid close contact with infected individuals."
+  },
+  {
+    "disease": "Diphtheria",
+    "symptoms": "Sore throat, fever, and a thick coating on the back of the throat.",
+    "home_remedies": "Rest and drink fluids.",
+    "precautions": "Get vaccinated as part of a routine childhood immunization schedule."
+  },
+  {
+    "disease": "Tetanus",
+    "symptoms": "Muscle spasms, stiffness, and difficulty swallowing.",
+    "home_remedies": "Seek immediate medical attention.",
+    "precautions": "Get vaccinated, and clean any deep or puncture wounds immediately."
+  },
+  {
+    "disease": "Varicella-Zoster Virus (VZV)",
+    "symptoms": "Fever, headache, and a painful, blister-like rash.",
+    "home_remedies": "Use over-the-counter pain relievers and apply a cool compress to the rash.",
+    "precautions": "Get vaccinated against chickenpox, which can prevent shingles later in life."
+  },
+  {
+    "disease": "Ringworm",
+    "symptoms": "Itchy, red, circular rash with raised edges.",
+    "home_remedies": "Use an over-the-counter antifungal cream or lotion, and keep the affected area clean and dry.",
+    "precautions": "Avoid sharing towels, clothing, or athletic equipment, and keep your skin clean and dry."
+  },
+  {
+    "disease": "Athlete's Foot",
+    "symptoms": "Itchy, scaly rash, redness, and blisters between the toes or on the feet.",
+    "home_remedies": "Keep feet clean and dry, change socks daily, and use over-the-counter antifungal creams or powders.",
+    "precautions": "Wear clean, dry socks and well-ventilated shoes, and avoid walking barefoot in public places like locker rooms."
+  },
+  {
+    "disease": "Jock Itch",
+    "symptoms": "An itchy, red, ring-shaped rash in the groin area.",
+    "home_remedies": "Keep the area clean and dry, and use an over-the-counter antifungal cream.",
+    "precautions": "Wear loose-fitting, cotton clothing, and shower after exercise."
+  },
+  {
+    "disease": "Cold Sores",
+    "symptoms": "Small, fluid-filled blisters on or around the lips.",
+    "home_remedies": "Apply an over-the-counter topical cream and avoid touching the sores.",
+    "precautions": "Avoid kissing or sharing utensils with someone who has a cold sore, and manage stress."
+  },
+  {
+    "disease": "Genital Herpes",
+    "symptoms": "Pain, itching, and sores on the genitals or anus.",
+    "home_remedies": "Keep the affected area clean and dry, and use over-the-counter pain relievers.",
+    "precautions": "Use condoms during sexual activity, and avoid sexual contact when sores are present."
+  },
+  {
+    "disease": "Molluscum Contagiosum",
+    "symptoms": "Small, flesh-colored bumps on the skin.",
+    "home_remedies": "Avoid scratching or picking at the bumps.",
+    "precautions": "Avoid sharing towels, clothing, or toys, and keep the affected area covered."
+  },
+  {
+    "disease": "Plantar Warts",
+    "symptoms": "Hard, grainy growths on the bottom of the feet.",
+    "home_remedies": "Use an over-the-counter salicylic acid treatment.",
+    "precautions": "Avoid walking barefoot in public showers or locker rooms."
+  },
+  {
+    "disease": "Eczema",
+    "symptoms": "Dry, itchy, inflamed skin.",
+    "home_remedies": "Moisturize regularly with a gentle, fragrance-free lotion, and avoid scratching the affected area.",
+    "precautions": "Avoid harsh soaps and detergents, identify and avoid triggers, and take short, lukewarm showers."
+  },
+  {
+    "disease": "Psoriasis",
+    "symptoms": "Thick, red, scaly patches on the skin.",
+    "home_remedies": "Use moisturizers and topical creams to soothe the skin, and take short, lukewarm baths.",
+    "precautions": "Keep the skin hydrated, manage stress, and identify and avoid triggers."
+  },
+  {
+    "disease": "Rosacea",
+    "symptoms": "Redness and visible blood vessels on the face, sometimes with bumps.",
+    "home_remedies": "Use a gentle, non-abrasive cleanser, and avoid triggers like spicy foods, alcohol, and extreme temperatures.",
+    "precautions": "Protect your skin from the sun, and identify and avoid personal triggers."
+  },
+  {
+    "disease": "Hives (Urticaria)",
+    "symptoms": "Red, itchy welts on the skin that can appear and disappear quickly.",
+    "home_remedies": "Apply a cool compress and use over-the-counter antihistamines.",
+    "precautions": "Identify and avoid triggers, which can include certain foods, medications, or allergens."
+  },
+  {
+    "disease": "Lupus",
+    "symptoms": "Fatigue, joint pain, and a butterfly-shaped rash on the face.",
+    "home_remedies": "Avoid sun exposure, manage stress, and eat a balanced diet.",
+    "precautions": "Work with a healthcare professional to manage symptoms and avoid triggers."
+  },
+  {
+    "disease": "Sarcoidosis",
+    "symptoms": "Fatigue, fever, swollen lymph nodes, and shortness of breath.",
+    "home_remedies": "Rest, and use over-the-counter pain relievers for aches and pains.",
+    "precautions": "There is no known way to prevent it, but a doctor can provide a treatment plan."
+  },
+  {
+    "disease": "Scleroderma",
+    "symptoms": "Thickening and hardening of the skin, swelling, and joint pain.",
+    "home_remedies": "Protect your hands and feet from the cold, and use moisturizers to keep skin soft.",
+    "precautions": "Avoid smoking, and manage stress."
+  },
+  {
+    "disease": "Sjogren's Syndrome",
+    "symptoms": "Dry eyes and dry mouth.",
+    "home_remedies": "Use artificial tears and saliva substitutes, and drink plenty of water.",
+    "precautions": "Avoid caffeine and alcohol, and use a humidifier."
+  },
+  {
+    "disease": "Chronic Obstructive Pulmonary Disease (COPD)",
+    "symptoms": "Shortness of breath, chronic cough, and wheezing.",
+    "home_remedies": "Quit smoking, and use a bronchodilator as prescribed.",
+    "precautions": "Avoid smoking and exposure to air pollution, and get regular exercise."
+  },
+  {
+    "disease": "Pneumonia",
+    "symptoms": "Cough, fever, difficulty breathing, and chest pain.",
+    "home_remedies": "Get plenty of rest, drink fluids, and use a humidifier.",
+    "precautions": "Get vaccinated against flu and pneumococcal disease, wash hands frequently, and avoid smoking."
+  },
+  {
+    "disease": "Asthma",
+    "symptoms": "Shortness of breath, wheezing, and coughing.",
+    "home_remedies": "Identify and avoid triggers, and use an inhaler as prescribed.",
+    "precautions": "Have an asthma action plan, and avoid smoke and allergens."
+  },
+  {
+    "disease": "Cystic Fibrosis",
+    "symptoms": "Persistent cough with thick mucus, and frequent lung infections.",
+    "home_remedies": "Follow a treatment plan from a healthcare professional, and engage in regular physical activity.",
+    "precautions": "Work closely with a medical team, and practice good hygiene to prevent infections."
+  },
+  {
+    "disease": "Pulmonary Hypertension",
+    "symptoms": "Shortness of breath, fatigue, and chest pain.",
+    "home_remedies": "Follow a doctor's treatment plan, and avoid strenuous exercise.",
+    "precautions": "Maintain a healthy weight, and avoid smoking."
+  },
+  {
+    "disease": "Tuberculosis (TB)",
+    "symptoms": "Persistent cough, chest pain, and weight loss.",
+    "home_remedies": "Follow the prescribed medication regimen without fail.",
+    "precautions": "Avoid close contact with infected individuals and get vaccinated if you live in or are traveling to a high-risk area."
+  },
+  {
+    "disease": "Bronchitis",
+    "symptoms": "Inflammation of the bronchial tubes, leading to a persistent cough with mucus.",
+    "home_remedies": "Rest, drink plenty of fluids, and use a humidifier.",
+    "precautions": "Avoid smoking and exposure to secondhand smoke, and get a flu vaccine."
+  },
+  {
+    "disease": "Emphysema",
+    "symptoms": "Shortness of breath, coughing, and wheezing.",
+    "home_remedies": "Quit smoking, and use a bronchodilator as prescribed.",
+    "precautions": "Avoid smoking, and avoid exposure to air pollution."
+  },
+  {
+    "disease": "Laryngitis",
+    "symptoms": "Hoarse voice or loss of voice, sore throat, and dry cough.",
+    "home_remedies": "Rest your voice, drink plenty of fluids, and use a humidifier.",
+    "precautions": "Avoid shouting or straining your voice, and don't smoke."
+  },
+  {
+    "disease": "Sleep Apnea",
+    "symptoms": "Loud snoring, gasping for air during sleep, and feeling tired after a full night's sleep.",
+    "home_remedies": "Lose weight, sleep on your side, and avoid alcohol and sedatives before bed.",
+    "precautions": "Use a CPAP machine as prescribed, and avoid sleeping on your back."
+  },
+  {
+    "disease": "Chronic Sinusitis",
+    "symptoms": "Facial pain, nasal congestion, and a reduced sense of smell.",
+    "home_remedies": "Use a saline nasal rinse, inhale steam, and apply a warm compress to your face.",
+    "precautions": "Avoid irritants like smoke and allergens, and use a humidifier."
+  },
+  {
+    "disease": "Acute Respiratory Distress Syndrome (ARDS)",
+    "symptoms": "Severe shortness of breath, and rapid, labored breathing.",
+    "home_remedies": "Seek immediate medical attention.",
+    "precautions": "There is no known way to prevent it, but managing underlying conditions is key."
+  },
+  {
+    "disease": "Pleural Effusion",
+    "symptoms": "Shortness of breath, chest pain, and a dry cough.",
+    "home_remedies": "Rest, and use over-the-counter pain relievers for aches and pains.",
+    "precautions": "Manage underlying conditions like heart failure or pneumonia."
+  },
+  {
+    "disease": "Pulmonary Embolism",
+    "symptoms": "Sudden shortness of breath, chest pain, and coughing up blood.",
+    "home_remedies": "Seek immediate medical attention.",
+    "precautions": "Stay active, and wear compression stockings if you are at high risk."
+  },
+  {
+    "disease": "Allergic Rhinitis",
+    "symptoms": "Sneezing, runny or stuffy nose, and itchy eyes.",
+    "home_remedies": "Avoid allergens, use a saline nasal rinse, and keep windows closed during high-pollen seasons.",
+    "precautions": "Identify and avoid triggers, keep your home clean, use an air purifier, and check pollen counts."
+  },
+  {
+    "disease": "Food Allergy",
+    "symptoms": "Hives, swelling of the face, tongue, or throat, and difficulty breathing.",
+    "home_remedies": "Avoid the allergenic food, and carry an epinephrine auto-injector if prescribed.",
+    "precautions": "Read food labels carefully, and inform others of your allergy."
+  },
+  {
+    "disease": "Contact Dermatitis",
+    "symptoms": "An itchy, red rash after contact with an irritant or allergen.",
+    "home_remedies": "Wash the affected area with soap and water, and apply a cool compress or calamine lotion.",
+    "precautions": "Identify and avoid the irritant or allergen, and use protective gloves."
+  },
+  {
+    "disease": "Drug Allergy",
+    "symptoms": "Hives, rash, itching, and swelling after taking a medication.",
+    "home_remedies": "Stop taking the medication immediately, and seek medical attention.",
+    "precautions": "Inform your doctor and pharmacist of your allergy, and wear a medical alert bracelet."
+  },
+  {
+    "disease": "Anaphylaxis",
+    "symptoms": "Severe, life-threatening allergic reaction with difficulty breathing, swelling, and a drop in blood pressure.",
+    "home_remedies": "Use an epinephrine auto-injector immediately and seek emergency medical care.",
+    "precautions": "Identify and avoid triggers, and carry an epinephrine auto-injector at all times."
+  },
+  {
+    "disease": "Angioedema",
+    "symptoms": "Swelling of the lips, tongue, or face.",
+    "home_remedies": "Take an antihistamine, and apply a cool compress to the swollen area.",
+    "precautions": "Identify and avoid triggers, which can include certain foods or medications."
+  },
+  {
+    "disease": "Sjogren's Syndrome",
+    "symptoms": "Dry eyes and dry mouth.",
+    "home_remedies": "Use artificial tears and saliva substitutes, and drink plenty of water.",
+    "precautions": "Avoid caffeine and alcohol, and use a humidifier."
+  },
+  {
+    "disease": "Celiac Disease",
+    "symptoms": "Digestive issues, bloating, abdominal pain, and fatigue after eating gluten.",
+    "home_remedies": "Follow a strict gluten-free diet.",
+    "precautions": "Read food labels carefully, and be aware of cross-contamination in kitchens."
+  },
+  {
+    "disease": "Lactose Intolerance",
+    "symptoms": "Bloating, gas, and diarrhea after consuming dairy products.",
+    "home_remedies": "Avoid or limit dairy products, or use a lactase enzyme supplement.",
+    "precautions": "Read food labels for hidden dairy, and try lactose-free alternatives."
+  },
+  {
+    "disease": "Crohn's Disease",
+    "symptoms": "Abdominal pain, severe diarrhea, fatigue, weight loss.",
+    "home_remedies": "Identify and avoid trigger foods, manage stress, and stay hydrated.",
+    "precautions": "Work with a doctor to create a diet plan, and take medication as prescribed."
+  },
+  {
+    "disease": "Ulcerative Colitis",
+    "symptoms": "Abdominal pain, bloody diarrhea, and weight loss.",
+    "home_remedies": "Identify and avoid trigger foods, and stay hydrated.",
+    "precautions": "Consult with a healthcare professional for a treatment plan, and avoid smoking."
+  },
+  {
+    "disease": "Irritable Bowel Syndrome (IBS)",
+    "symptoms": "Abdominal pain, cramping, bloating, and changes in bowel habits.",
+    "home_remedies": "Identify and avoid trigger foods, manage stress, and increase fiber intake gradually.",
+    "precautions": "Maintain a food diary to identify triggers, practice relaxation techniques, and stay physically active."
+  },
+  {
+    "disease": "Gastritis",
+    "symptoms": "Stomach pain, nausea, and vomiting.",
+    "home_remedies": "Eat a bland diet, and avoid spicy and acidic foods.",
+    "precautions": "Avoid alcohol and NSAIDs, and manage stress."
+  },
+  {
+    "disease": "Peptic Ulcer",
+    "symptoms": "Burning stomach pain, bloating, and nausea.",
+    "home_remedies": "Avoid spicy foods, and manage stress.",
+    "precautions": "Avoid smoking and excessive alcohol, and don't take NSAIDs without food."
+  },
+  {
+    "disease": "Appendicitis",
+    "symptoms": "Sudden pain that begins around the navel and shifts to the lower right abdomen.",
+    "home_remedies": "Seek immediate medical attention.",
+    "precautions": "There is no known way to prevent it."
+  },
+  {
+    "disease": "Pancreatitis",
+    "symptoms": "Upper abdominal pain, nausea, and vomiting.",
+    "home_remedies": "Eat a low-fat diet, and avoid alcohol.",
+    "precautions": "Limit alcohol consumption, and maintain a healthy weight."
+  },
+  {
+    "disease": "Hemorrhoids",
+    "symptoms": "Swollen veins in the rectum and anus, causing itching, pain, and bleeding.",
+    "home_remedies": "Take a warm sitz bath, use over-the-counter creams, and increase fiber and water intake.",
+    "precautions": "Avoid straining during bowel movements, increase fiber and fluid intake, and don’t sit on the toilet for extended periods."
+  },
+  {
+    "disease": "Diverticulitis",
+    "symptoms": "Abdominal pain, fever, and nausea.",
+    "home_remedies": "Follow a clear liquid diet during a flare-up, and gradually add fiber back into your diet.",
+    "precautions": "Eat a high-fiber diet, and drink plenty of water."
+  },
+  {
+    "disease": "Chronic Constipation",
+    "symptoms": "Infrequent or difficult bowel movements.",
+    "home_remedies": "Increase fiber and water intake, and engage in regular physical activity.",
+    "precautions": "Eat a balanced diet with plenty of fruits and vegetables, stay hydrated, and don’t ignore the urge to have a bowel movement."
+  },
+  {
+    "disease": "Kidney Stones",
+    "symptoms": "Severe pain in the back or side, nausea, vomiting, and blood in the urine.",
+    "home_remedies": "Drink plenty of water to flush out the stones, and use over-the-counter pain relievers.",
+    "precautions": "Stay hydrated with water, limit sodium and animal protein intake, and avoid excessive consumption of oxalate-rich foods."
+  },
+  {
+    "disease": "Urinary Tract Infection (UTI)",
+    "symptoms": "Pain or burning during urination, frequent urge to urinate, and cloudy or strong-smelling urine.",
+    "home_remedies": "Drink plenty of water to flush out bacteria, and avoid caffeine and alcohol.",
+    "precautions": "Urinate after sexual activity, wipe from front to back, and drink cranberry juice."
+  },
+  {
+    "disease": "Interstitial Cystitis (Painful Bladder Syndrome)",
+    "symptoms": "Chronic bladder pain and pressure, and frequent urination.",
+    "home_remedies": "Avoid trigger foods (e.g., acidic foods, caffeine), and manage stress.",
+    "precautions": "Follow a bladder-friendly diet, and practice relaxation techniques."
+  },
+  {
+    "disease": "Benign Prostatic Hyperplasia (BPH)",
+    "symptoms": "Frequent, urgent need to urinate, and a weak urine stream.",
+    "home_remedies": "Limit fluid intake before bed, and avoid caffeine and alcohol.",
+    "precautions": "Maintain a healthy lifestyle, and see a doctor for evaluation and treatment."
+  },
+  {
+    "disease": "Kidney Infection",
+    "symptoms": "Fever, back pain, and painful urination.",
+    "home_remedies": "Drink plenty of water, and use a heating pad on your back.",
+    "precautions": "Drink plenty of water, and treat urinary tract infections promptly to prevent them from spreading to the kidneys."
+  },
+  {
+    "disease": "Scoliosis",
+    "symptoms": "Sideways curvature of the spine.",
+    "home_remedies": "Perform specific exercises and stretches to strengthen core muscles.",
+    "precautions": "Maintain good posture, and seek professional care from a physical therapist."
+  },
+  {
+    "disease": "Spinal Stenosis",
+    "symptoms": "Back pain, numbness, and tingling in the legs.",
+    "home_remedies": "Maintain a healthy weight, and perform gentle stretches and exercises.",
+    "precautions": "Practice good posture, and get regular exercise."
+  },
+  {
+    "disease": "Osteoarthritis",
+    "symptoms": "Pain, stiffness, and loss of flexibility in a joint.",
+    "home_remedies": "Regular, gentle exercise, applying heat or cold, and maintaining a healthy weight.",
+    "precautions": "Stay active to strengthen muscles around joints, use proper form during exercise, and maintain a healthy weight."
+  },
+  {
+    "disease": "Rheumatoid Arthritis",
+    "symptoms": "Pain, swelling, and stiffness in the joints, often affecting both sides of the body.",
+    "home_remedies": "Gentle exercise, applying heat or cold, and using assistive devices.",
+    "precautions": "Eat an anti-inflammatory diet, manage stress, and avoid smoking."
+  },
+  {
+    "disease": "Gout",
+    "symptoms": "Sudden, severe attacks of pain, swelling, and redness in a joint, often the big toe.",
+    "home_remedies": "Rest the affected joint, apply a cold compress, and drink plenty of water.",
+    "precautions": "Avoid foods high in purines (e.g., red meat, shellfish, alcohol), stay hydrated, and maintain a healthy weight."
+  },
+  {
+    "disease": "Fibromyalgia",
+    "symptoms": "Widespread musculoskeletal pain, fatigue, sleep and memory problems.",
+    "home_remedies": "Regular, low-impact exercise, stress reduction techniques, and maintaining a regular sleep schedule.",
+    "precautions": "Pace your activities, find a support group, and explore alternative therapies like acupuncture or massage."
+  },
+  {
+    "disease": "Carpal Tunnel Syndrome",
+    "symptoms": "Numbness, tingling, or weakness in the hand and arm.",
+    "home_remedies": "Wear a wrist brace, perform gentle hand stretches, and take frequent breaks from repetitive hand motions.",
+    "precautions": "Practice good posture, use an ergonomic keyboard and mouse, and avoid repetitive wrist motions."
+  },
+  {
+    "disease": "Bursitis",
+    "symptoms": "Pain and swelling around a joint, especially the shoulder, elbow, or hip.",
+    "home_remedies": "Rest the joint, apply ice, and avoid activities that aggravate the condition.",
+    "precautions": "Warm up before exercise, use proper technique during physical activity, and avoid prolonged pressure on a single joint."
+  },
+  {
+    "disease": "Plantar Fasciitis",
+    "symptoms": "Stabbing pain in the heel of the foot, especially with the first steps in the morning.",
+    "home_remedies": "Stretch the calf muscles and foot, use arch supports, and apply ice to the affected area.",
+    "precautions": "Wear supportive shoes, avoid walking barefoot on hard surfaces, and maintain a healthy weight."
+  },
+  {
+    "disease": "Plantar Warts",
+    "symptoms": "Hard, grainy growths on the bottom of the feet.",
+    "home_remedies": "Use an over-the-counter salicylic acid treatment.",
+    "precautions": "Avoid walking barefoot in public showers or locker rooms."
+  },
+  {
+    "disease": "Bunions",
+    "symptoms": "A bony bump on the joint at the base of the big toe.",
+    "home_remedies": "Wear wide shoes with a low heel and soft soles, and use a bunion pad.",
+    "precautions": "Wear comfortable shoes that fit properly, and avoid tight or high-heeled shoes."
+  },
+  {
+    "disease": "Hammertoe",
+    "symptoms": "An abnormal bend in the middle joint of a toe.",
+    "home_remedies": "Wear shoes with a deep, wide toe box, and use a toe pad to relieve pressure.",
+    "precautions": "Wear comfortable shoes with a proper fit, and avoid high heels."
+  },
+  {
+    "disease": "Rotator Cuff Tendinitis",
+    "symptoms": "Dull ache in the shoulder, which worsens with arm movements.",
+    "home_remedies": "Rest the shoulder, and apply ice to the area.",
+    "precautions": "Warm up before exercise, and use proper form when lifting objects."
+  },
+  {
+    "disease": "Tennis Elbow",
+    "symptoms": "Pain and tenderness on the outside of the elbow.",
+    "home_remedies": "Rest the elbow, and apply ice to the area.",
+    "precautions": "Use proper form during sports or activities, and use a brace to support the elbow."
+  },
+  {
+    "disease": "Golfer's Elbow",
+    "symptoms": "Pain and tenderness on the inside of the elbow.",
+    "home_remedies": "Rest the elbow, and apply ice to the area.",
+    "precautions": "Use proper form during sports or activities, and perform stretches to warm up your muscles."
+  },
+  {
+    "disease": "Sciatica",
+    "symptoms": "Sharp pain that radiates from the lower back down the leg.",
+    "home_remedies": "Apply a cold pack to the painful area, perform gentle stretches, and avoid prolonged sitting.",
+    "precautions": "Maintain good posture, lift with your legs, and get regular exercise to strengthen your core and back muscles."
+  },
+  {
+    "disease": "Shingles",
+    "symptoms": "Painful rash with fluid-filled blisters, usually on one side of the body.",
+    "home_remedies": "Use cool compresses on the rash, and use over-the-counter pain relievers.",
+    "precautions": "Get the shingles vaccine, and avoid close contact with pregnant women, infants, and people with weakened immune systems."
+  },
+  {
+    "disease": "Cellulitis",
+    "symptoms": "Red, swollen, and painful area of skin that is warm to the touch, often spreading rapidly.",
+    "home_remedies": "Keep the affected limb elevated, and apply a cool compress to reduce swelling and pain.",
+    "precautions": "Keep skin clean and moisturized to prevent cracks, and treat any cuts or scrapes immediately."
+  },
+  {
+    "disease": "Impetigo",
+    "symptoms": "Red sores that form on the face, hands, or neck and eventually crust over.",
+    "home_remedies": "Wash the affected area with antibacterial soap and water, and apply an antibiotic ointment.",
+    "precautions": "Wash hands frequently, avoid scratching the sores, and do not share towels or clothing."
+  },
+  {
+    "disease": "Boils",
+    "symptoms": "Painful, pus-filled lumps on the skin.",
+    "home_remedies": "Apply a warm compress to the area to help it drain, and keep the area clean.",
+    "precautions": "Practice good hygiene, avoid squeezing or picking at the boil, and wash clothing and towels in hot water."
+  },
+  {
+    "disease": "Folliculitis",
+    "symptoms": "Small, red bumps or pimples around hair follicles, often with itching or soreness.",
+    "home_remedies": "Apply a warm compress, and use an antibacterial soap to wash the affected area.",
+    "precautions": "Avoid tight-fitting clothing, shave in the direction of hair growth, and keep your skin clean and dry."
+  },
+  {
+    "disease": "Carbuncles",
+    "symptoms": "A cluster of painful, pus-filled boils under the skin.",
+    "home_remedies": "Apply a warm compress to help it drain, and keep the area clean.",
+    "precautions": "Practice good hygiene, and avoid squeezing or picking at the boils."
+  },
+  {
+    "disease": "Furuncles",
+    "symptoms": "A painful, pus-filled lump under the skin, redness, and swelling.",
+    "home_remedies": "Apply a warm compress to help it drain, and keep the area clean.",
+    "precautions": "Practice good hygiene, and avoid squeezing or picking at the boil."
+  },
+  {
+    "disease": "Hepatitis A",
+    "symptoms": "Fatigue, nausea, abdominal pain, and dark urine.",
+    "home_remedies": "Rest, eat a healthy diet, and avoid alcohol.",
+    "precautions": "Get vaccinated, wash hands after using the bathroom and before preparing food, and avoid contaminated food or water."
+  },
+  {
+    "disease": "Hepatitis B",
+    "symptoms": "Fever, fatigue, and abdominal pain.",
+    "home_remedies": "Rest and avoid alcohol.",
+    "precautions": "Get vaccinated, use condoms during sex, and do not share needles or personal hygiene items."
+  },
+  {
+    "disease": "Hepatitis C",
+    "symptoms": "Fatigue, fever, and jaundice (yellowing of the skin and eyes).",
+    "home_remedies": "Rest and avoid alcohol.",
+    "precautions": "Do not share needles, and use condoms during sex."
+  },
+  {
+    "disease": "HIV/AIDS",
+    "symptoms": "Fever, fatigue, and swollen lymph nodes.",
+    "home_remedies": "Follow a doctor's treatment plan and maintain a healthy lifestyle.",
+    "precautions": "Use condoms during sex and avoid sharing needles."
+  },
+  {
+    "disease": "Gonorrhea",
+    "symptoms": "Painful urination, and abnormal discharge from the penis or vagina.",
+    "home_remedies": "Seek immediate medical attention for antibiotic treatment.",
+    "precautions": "Use condoms during sexual activity, and get tested regularly if you are sexually active."
+  },
+  {
+    "disease": "Chlamydia",
+    "symptoms": "Abnormal discharge from the penis or vagina, and painful urination.",
+    "home_remedies": "Seek immediate medical attention for antibiotic treatment.",
+    "precautions": "Use condoms during sexual activity, and get tested regularly if you are sexually active."
+  },
+  {
+    "disease": "Syphilis",
+    "symptoms": "A painless sore (chancre) on the genitals or mouth, and a non-itchy body rash.",
+    "home_remedies": "Seek immediate medical attention for antibiotic treatment.",
+    "precautions": "Use condoms during sexual activity, and avoid sexual contact when sores are present."
+  },
+  {
+    "disease": "Genital Herpes",
+    "symptoms": "Pain, itching, and sores on the genitals or anus.",
+    "home_remedies": "Keep the affected area clean and dry, and use over-the-counter pain relievers.",
+    "precautions": "Use condoms during sexual activity, and avoid sexual contact when sores are present."
+  },
+  {
+    "disease": "HPV (Human Papillomavirus)",
+    "symptoms": "Genital warts, and changes in the cervix (in women).",
+    "home_remedies": "Treat warts with over-the-counter medication or a doctor's treatment plan.",
+    "precautions": "Get vaccinated, and use condoms during sexual activity."
+  },
+  {
+    "disease": "Trichomoniasis",
+    "symptoms": "Itching, burning, and a frothy, yellow-green vaginal discharge.",
+    "home_remedies": "Seek medical attention for antibiotic treatment.",
+    "precautions": "Use condoms during sexual activity."
+  },
+  {
+    "disease": "Urinary Tract Infection (UTI)",
+    "symptoms": "Pain or burning during urination, frequent urge to urinate, and cloudy or strong-smelling urine.",
+    "home_remedies": "Drink plenty of water to flush out bacteria, and avoid caffeine and alcohol.",
+    "precautions": "Urinate after sexual activity, wipe from front to back, and drink cranberry juice."
+  },
+  {
+    "disease": "Yeast Infection (Candidiasis)",
+    "symptoms": "Itching, burning, and discharge.",
+    "home_remedies": "Use over-the-counter antifungal creams or suppositories.",
+    "precautions": "Wear breathable cotton underwear, avoid tight-fitting clothing, and don't use perfumed hygiene products."
+  },
+  {
+    "disease": "Bacterial Vaginosis (BV)",
+    "symptoms": "Thin, gray, or white discharge with a foul odor.",
+    "home_remedies": "Seek medical attention for antibiotic treatment.",
+    "precautions": "Avoid douching and perfumed hygiene products, and use condoms during sex."
+  },
+  {
+    "disease": "Endometriosis",
+    "symptoms": "Painful periods, chronic pelvic pain, and pain during intercourse.",
+    "home_remedies": "Use a heating pad, engage in light exercise, and manage stress.",
+    "precautions": "Consult with a healthcare professional to create a personalized pain management plan."
+  },
+  {
+    "disease": "Polycystic Ovary Syndrome (PCOS)",
+    "symptoms": "Irregular periods, excess hair growth, weight gain, and acne.",
+    "home_remedies": "Maintain a healthy weight, eat a balanced diet, and get regular physical activity.",
+    "precautions": "Manage your lifestyle to reduce insulin resistance and inflammation."
+  },
+  {
+    "disease": "Prostate Cancer",
+    "symptoms": "Difficulty urinating, and pain or discomfort in the pelvic area.",
+    "home_remedies": "Maintain a healthy weight, and eat a diet rich in fruits and vegetables.",
+    "precautions": "Talk to your doctor about regular prostate exams, especially if you are over 50."
+  },
+  {
+    "disease": "Benign Prostatic Hyperplasia (BPH)",
+    "symptoms": "Frequent, urgent need to urinate, and a weak urine stream.",
+    "home_remedies": "Limit fluid intake before bed, and avoid caffeine and alcohol.",
+    "precautions": "Maintain a healthy lifestyle, and see a doctor for evaluation and treatment."
+  },
+  {
+    "disease": "Erectile Dysfunction",
+    "symptoms": "Inability to achieve or maintain an erection.",
+    "home_remedies": "Maintain a healthy lifestyle, manage stress, and avoid smoking and excessive alcohol.",
+    "precautions": "Address underlying health issues like high blood pressure or diabetes, and seek medical advice."
+  },
+  {
+    "disease": "Ovarian Cancer",
+    "symptoms": "Bloating, pelvic pain, and feeling full quickly after eating.",
+    "home_remedies": "Seek immediate medical attention.",
+    "precautions": "Maintain a healthy weight, and talk to your doctor about risk factors."
+  },
+  {
+    "disease": "Breast Cancer",
+    "symptoms": "A lump in the breast, or a change in breast size or shape.",
+    "home_remedies": "Seek immediate medical attention.",
+    "precautions": "Get regular mammograms, and perform monthly self-exams."
+  },
+  {
+    "disease": "Cervical Cancer",
+    "symptoms": "Abnormal vaginal bleeding, and pelvic pain.",
+    "home_remedies": "Seek immediate medical attention.",
+    "precautions": "Get vaccinated against HPV, and get regular Pap tests."
+  },
+  {
+    "disease": "Uterine Cancer",
+    "symptoms": "Abnormal vaginal bleeding, and pelvic pain.",
+    "home_remedies": "Seek immediate medical attention.",
+    "precautions": "Maintain a healthy weight, and talk to your doctor about risk factors."
+  },
+  {
+    "disease": "Colon Cancer",
+    "symptoms": "A change in bowel habits, blood in the stool, and abdominal discomfort.",
+    "home_remedies": "Eat a high-fiber diet, and maintain a healthy weight.",
+    "precautions": "Get regular colonoscopies, especially after age 50, and avoid smoking and excessive alcohol."
+  },
+  {
+    "disease": "Lung Cancer",
+    "symptoms": "A persistent cough, shortness of breath, and chest pain.",
+    "home_remedies": "Seek immediate medical attention.",
+    "precautions": "Quit smoking, and avoid exposure to secondhand smoke."
+  },
+  {
+    "disease": "Prostate Cancer",
+    "symptoms": "Difficulty urinating, and pain or discomfort in the pelvic area.",
+    "home_remedies": "Maintain a healthy weight, and eat a diet rich in fruits and vegetables.",
+    "precautions": "Talk to your doctor about regular prostate exams, especially if you are over 50."
+  },
+  {
+    "disease": "Skin Cancer",
+    "symptoms": "A change in a mole, or a new growth on the skin.",
+    "home_remedies": "Use sunscreen with an SPF of 30 or higher, and wear protective clothing.",
+    "precautions": "Avoid prolonged sun exposure, especially during peak hours, and check your skin regularly."
+  },
+  {
+    "disease": "Thyroid Cancer",
+    "symptoms": "A lump in the neck, and a change in your voice.",
+    "home_remedies": "Seek immediate medical attention.",
+    "precautions": "Avoid unnecessary radiation exposure, especially to the neck area."
+  },
+  {
+    "disease": "Brain Tumors",
+    "symptoms": "Headaches, seizures, and changes in vision or speech.",
+    "home_remedies": "Seek immediate medical attention.",
+    "precautions": "There is no known way to prevent it."
+  },
+  {
+    "disease": "Leukemia",
+    "symptoms": "Fatigue, fever, and bruising or bleeding easily.",
+    "home_remedies": "Follow a doctor's treatment plan.",
+    "precautions": "There is no known way to prevent it."
+  },
+  {
+    "disease": "Lymphoma",
+    "symptoms": "Swollen lymph nodes, fever, and night sweats.",
+    "home_remedies": "Follow a doctor's treatment plan.",
+    "precautions": "There is no known way to prevent it."
+  },
+  {
+    "disease": "Multiple Myeloma",
+    "symptoms": "Bone pain, fatigue, and frequent infections.",
+    "home_remedies": "Follow a doctor's treatment plan.",
+    "precautions": "There is no known way to prevent it."
+  },
+  {
+    "disease": "Anemia (Iron-Deficiency)",
+    "symptoms": "Fatigue, weakness, pale skin, and shortness of breath.",
+    "home_remedies": "Eat a diet rich in iron (e.g., red meat, beans, leafy greens) and vitamin C to aid absorption.",
+    "precautions": "Eat a balanced diet with iron-rich foods, and consult a doctor if you have symptoms."
+  },
+  {
+    "disease": "Anemia (B12 Deficiency)",
+    "symptoms": "Fatigue, weakness, tingling in the hands and feet, and memory problems.",
+    "home_remedies": "Eat a diet rich in B12 (e.g., meat, fish, fortified cereals) or take a supplement.",
+    "precautions": "Maintain a balanced diet, and talk to your doctor about supplements if you are a vegetarian or vegan."
+  },
+  {
+    "disease": "Hemophilia",
+    "symptoms": "Excessive bleeding from even minor injuries.",
+    "home_remedies": "Avoid contact sports and activities that could cause injury.",
+    "precautions": "Carry a medical alert bracelet, and inform others of your condition."
+  },
+  {
+    "disease": "Sickle Cell Anemia",
+    "symptoms": "Fatigue, pain episodes, and frequent infections.",
+    "home_remedies": "Drink plenty of water, and avoid extreme temperatures.",
+    "precautions": "Avoid triggers for pain episodes, and maintain a healthy lifestyle."
+  },
+  {
+    "disease": "Thalassemia",
+    "symptoms": "Fatigue, pale skin, and slow growth.",
+    "home_remedies": "Follow a doctor's treatment plan, which may include blood transfusions.",
+    "precautions": "There is no known way to prevent it, but genetic counseling is available."
+  },
+  {
+    "disease": "Aneurysm",
+    "symptoms": "Severe headache, blurred vision, and dizziness.",
+    "home_remedies": "Seek immediate medical attention.",
+    "precautions": "Control blood pressure and cholesterol, and avoid smoking and excessive alcohol intake."
+  },
+  {
+    "disease": "Stroke",
+    "symptoms": "Sudden numbness or weakness, confusion, and trouble speaking.",
+    "home_remedies": "Seek immediate medical attention.",
+    "precautions": "Control blood pressure and cholesterol, manage diabetes, and avoid smoking."
+  },
+  {
+    "disease": "Heart Attack",
+    "symptoms": "Chest pain or pressure, shortness of breath, and pain in the arm, neck, or jaw.",
+    "home_remedies": "Seek immediate medical attention.",
+    "precautions": "Maintain a heart-healthy diet, exercise regularly, and avoid smoking."
+  },
+  {
+    "disease": "Heart Failure",
+    "symptoms": "Shortness of breath, fatigue, and swelling in the legs, ankles, and feet.",
+    "home_remedies": "Follow a low-sodium diet, and manage fluid intake.",
+    "precautions": "Maintain a heart-healthy lifestyle, and manage underlying conditions like high blood pressure and diabetes."
+  },
+  {
+    "disease": "Arrhythmia",
+    "symptoms": "A sensation of a fluttering heart, a racing heart, or a slow heartbeat.",
+    "home_remedies": "Avoid caffeine, alcohol, and stress, and maintain a healthy lifestyle.",
+    "precautions": "Manage underlying conditions, and avoid triggers."
+  },
+  {
+    "disease": "Hypertension (High Blood Pressure)",
+    "symptoms": "Often has no symptoms, but can lead to headaches or dizziness in severe cases.",
+    "home_remedies": "Follow a low-sodium diet, exercise regularly, and manage stress.",
+    "precautions": "Maintain a healthy weight, limit alcohol intake, avoid smoking, and get regular checkups."
+  },
+  {
+    "disease": "Hypotension (Low Blood Pressure)",
+    "symptoms": "Dizziness, lightheadedness, and fainting.",
+    "home_remedies": "Drink plenty of fluids, and eat a balanced diet with some salt.",
+    "precautions": "Stay hydrated, and stand up slowly from a sitting or lying position."
+  },
+  {
+    "disease": "Heart Palpitations",
+    "symptoms": "A sensation of a rapid or fluttering heart.",
+    "home_remedies": "Avoid caffeine, alcohol, and stress.",
+    "precautions": "Manage stress, and avoid triggers."
+  },
+  {
+    "disease": "Coronary Artery Disease (CAD)",
+    "symptoms": "Chest pain or pressure, and shortness of breath.",
+    "home_remedies": "Eat a heart-healthy diet, exercise regularly, and quit smoking.",
+    "precautions": "Manage high blood pressure and cholesterol, and maintain a healthy weight."
+  },
+  {
+    "disease": "Peripheral Artery Disease (PAD)",
+    "symptoms": "Leg pain or cramping when walking, and numbness or weakness in the legs.",
+    "home_remedies": "Quit smoking, and exercise regularly to improve blood flow.",
+    "precautions": "Manage underlying conditions like diabetes and high blood pressure, and maintain a healthy weight."
+  },
+  {
+    "disease": "Deep Vein Thrombosis (DVT)",
+    "symptoms": "Swelling, pain, and redness in a leg.",
+    "home_remedies": "Elevate your leg, and use a warm compress to reduce pain.",
+    "precautions": "Stay active, and wear compression stockings if you are at high risk."
+  },
+  {
+    "disease": "Anemia (Iron-Deficiency)",
+    "symptoms": "Fatigue, weakness, pale skin, and shortness of breath.",
+    "home_remedies": "Eat a diet rich in iron (e.g., red meat, beans, leafy greens) and vitamin C to aid absorption.",
+    "precautions": "Eat a balanced diet with iron-rich foods, and consult a doctor if you have symptoms."
+  },
+  {
+    "disease": "Anemia (B12 Deficiency)",
+    "symptoms": "Fatigue, weakness, tingling in the hands and feet, and memory problems.",
+    "home_remedies": "Eat a diet rich in B12 (e.g., meat, fish, fortified cereals) or take a supplement.",
+    "precautions": "Maintain a balanced diet, and talk to your doctor about supplements if you are a vegetarian or vegan."
+  },
+  {
+    "disease": "Hemophilia",
+    "symptoms": "Excessive bleeding from even minor injuries.",
+    "home_remedies": "Avoid contact sports and activities that could cause injury.",
+    "precautions": "Carry a medical alert bracelet, and inform others of your condition."
+  },
+  {
+    "disease": "Sickle Cell Anemia",
+    "symptoms": "Fatigue, pain episodes, and frequent infections.",
+    "home_remedies": "Drink plenty of water, and avoid extreme temperatures.",
+    "precautions": "Avoid triggers for pain episodes, and maintain a healthy lifestyle."
+  },
+  {
+    "disease": "Thalassemia",
+    "symptoms": "Fatigue, pale skin, and slow growth.",
+    "home_remedies": "Follow a doctor's treatment plan, which may include blood transfusions.",
+    "precautions": "There is no known way to prevent it, but genetic counseling is available."
+  },
+  {
+    "disease": "Acute Lymphocytic Leukemia (ALL)",
+    "symptoms": "Fatigue, fever, and bruising or bleeding easily.",
+    "home_remedies": "Follow a doctor's treatment plan.",
+    "precautions": "There is no known way to prevent it."
+  },
+  {
+    "disease": "Chronic Lymphocytic Leukemia (CLL)",
+    "symptoms": "Often no symptoms in early stages, but can cause fatigue and swollen lymph nodes.",
+    "home_remedies": "Follow a doctor's treatment plan.",
+    "precautions": "There is no known way to prevent it."
+  },
+  {
+    "disease": "Acute Myeloid Leukemia (AML)",
+    "symptoms": "Fatigue, fever, and bruising or bleeding easily.",
+    "home_remedies": "Follow a doctor's treatment plan.",
+    "precautions": "There is no known way to prevent it."
+  },
+  {
+    "disease": "Chronic Myeloid Leukemia (CML)",
+    "symptoms": "Fatigue, weight loss, and an enlarged spleen.",
+    "home_remedies": "Follow a doctor's treatment plan.",
+    "precautions": "There is no known way to prevent it."
+  },
+  {
+    "disease": "Hodgkin Lymphoma",
+    "symptoms": "Swollen lymph nodes, fever, and night sweats.",
+    "home_remedies": "Follow a doctor's treatment plan.",
+    "precautions": "There is no known way to prevent it."
+  },
+  {
+    "disease": "Non-Hodgkin Lymphoma",
+    "symptoms": "Swollen lymph nodes, fever, and night sweats.",
+    "home_remedies": "Follow a doctor's treatment plan.",
+    "precautions": "There is no known way to prevent it."
+  },
+  {
+    "disease": "Multiple Myeloma",
+    "symptoms": "Bone pain, fatigue, and frequent infections.",
+    "home_remedies": "Follow a doctor's treatment plan.",
+    "precautions": "There is no known way to prevent it."
+  },
+  {
+    "disease": "Brain Tumors",
+    "symptoms": "Headaches, seizures, and changes in vision or speech.",
+    "home_remedies": "Seek immediate medical attention.",
+    "precautions": "There is no known way to prevent it."
+  },
+  {
+    "disease": "Spinal Cord Tumors",
+    "symptoms": "Back pain, numbness, and muscle weakness.",
+    "home_remedies": "Seek medical attention.",
+    "precautions": "There is no known way to prevent it."
+  },
+  {
+    "disease": "Endometriosis",
+    "symptoms": "Painful periods, chronic pelvic pain, and pain during intercourse.",
+    "home_remedies": "Use a heating pad, engage in light exercise, and manage stress.",
+    "precautions": "Consult with a healthcare professional to create a personalized pain management plan."
+  },
+  {
+    "disease": "PCOS (Polycystic Ovary Syndrome)",
+    "symptoms": "Irregular periods, excess hair growth, weight gain, and acne.",
+    "home_remedies": "Maintain a healthy weight, eat a balanced diet, and get regular physical activity.",
+    "precautions": "Manage your lifestyle to reduce insulin resistance and inflammation."
+  },
+  {
+    "disease": "Erectile Dysfunction",
+    "symptoms": "Inability to achieve or maintain an erection.",
+    "home_remedies": "Maintain a healthy lifestyle, manage stress, and avoid smoking and excessive alcohol.",
+    "precautions": "Address underlying health issues like high blood pressure or diabetes, and seek medical advice."
+  },
+  {
+    "disease": "Prostate Cancer",
+    "symptoms": "Difficulty urinating, and pain or discomfort in the pelvic area.",
+    "home_remedies": "Maintain a healthy weight, and eat a diet rich in fruits and vegetables.",
+    "precautions": "Talk to your doctor about regular prostate exams, especially if you are over 50."
+  },
+  {
+    "disease": "Benign Prostatic Hyperplasia (BPH)",
+    "symptoms": "Frequent, urgent need to urinate, and a weak urine stream.",
+    "home_remedies": "Limit fluid intake before bed, and avoid caffeine and alcohol.",
+    "precautions": "Maintain a healthy lifestyle, and see a doctor for evaluation and treatment."
+  },
+  {
+    "disease": "Urinary Incontinence",
+    "symptoms": "Involuntary leakage of urine.",
+    "home_remedies": "Perform Kegel exercises to strengthen pelvic floor muscles, and manage fluid intake.",
+    "precautions": "Maintain a healthy weight, and practice bladder training exercises."
+  },
+  {
+    "disease": "Kidney Infection",
+    "symptoms": "Fever, back pain, and painful urination.",
+    "home_remedies": "Drink plenty of water, and use a heating pad on your back.",
+    "precautions": "Drink plenty of water, and treat urinary tract infections promptly to prevent them from spreading to the kidneys."
+  },
+  {
+    "disease": "Sepsis",
+    "symptoms": "Fever, rapid heart rate, confusion, and difficulty breathing.",
+    "home_remedies": "Seek immediate medical attention.",
+    "precautions": "Practice good hygiene, and get vaccinated against preventable infectious diseases."
+  },
+  {
+    "disease": "Toxic Shock Syndrome (TSS)",
+    "symptoms": "High fever, a rash that resembles a sunburn, and low blood pressure.",
+    "home_remedies": "Seek immediate medical attention.",
+    "precautions": "Use tampons with the lowest absorbency necessary, and change them frequently."
+  },
+  {
+    "disease": "Anxiety",
+    "symptoms": "Excessive worry, feeling on edge, restlessness, and physical symptoms like a racing heart and shortness of breath.",
+    "home_remedies": "Practice deep breathing and mindfulness, engage in regular physical activity, and limit caffeine and alcohol.",
+    "precautions": "Establish a routine, manage stress, get enough sleep, and seek professional help if symptoms are severe."
+  },
+  {
+    "disease": "Depression",
+    "symptoms": "Persistent sadness, loss of interest in activities, fatigue, and changes in appetite and sleep patterns.",
+    "home_remedies": "Engage in hobbies you enjoy, talk to a trusted friend or family member, and get regular exercise.",
+    "precautions": "Seek professional help, maintain a social support system, and practice mindfulness."
+  },
+  {
+    "disease": "Bipolar Disorder",
+    "symptoms": "Extreme mood swings, including emotional highs (mania) and lows (depression).",
+    "home_remedies": "Maintain a consistent sleep schedule, and manage stress.",
+    "precautions": "Work closely with a healthcare professional, and take medication as prescribed."
+  },
+  {
+    "disease": "Schizophrenia",
+    "symptoms": "Hallucinations, delusions, and disordered thinking.",
+    "home_remedies": "Follow a doctor's treatment plan, and maintain a stable routine.",
+    "precautions": "Seek professional help immediately if symptoms appear, and build a strong support system."
+  },
+  {
+    "disease": "OCD (Obsessive-Compulsive Disorder)",
+    "symptoms": "Unwanted, intrusive thoughts and repetitive behaviors.",
+    "home_remedies": "Practice mindfulness and deep breathing exercises, and engage in hobbies.",
+    "precautions": "Seek professional help from a therapist, and consider medication as a treatment option."
+  },
+  {
+    "disease": "PTSD (Post-Traumatic Stress Disorder)",
+    "symptoms": "Flashbacks, nightmares, and severe anxiety after a traumatic event.",
+    "home_remedies": "Seek professional therapy, find a support group, and practice relaxation techniques.",
+    "precautions": "Avoid triggers, build a strong support system, and practice self-care."
+  },
+  {
+    "disease": "Panic Disorder",
+    "symptoms": "Sudden, unexpected attacks of intense fear, accompanied by physical symptoms like a racing heart and shortness of breath.",
+    "home_remedies": "Practice deep breathing and grounding techniques, and seek professional help.",
+    "precautions": "Identify and avoid triggers, and practice stress-management techniques."
+  },
+  {
+    "disease": "Generalized Anxiety Disorder (GAD)",
+    "symptoms": "Persistent, excessive worry about everyday events.",
+    "home_remedies": "Practice mindfulness and relaxation techniques, and get regular exercise.",
+    "precautions": "Seek professional help, and establish a consistent routine."
+  },
+  {
+    "disease": "Social Anxiety Disorder",
+    "symptoms": "Intense fear of social situations, and a fear of being judged by others.",
+    "home_remedies": "Practice role-playing and exposure therapy, and seek professional help.",
+    "precautions": "Practice relaxation techniques, and gradually expose yourself to social situations."
+  },
+  {
+    "disease": "Specific Phobia",
+    "symptoms": "Intense, irrational fear of a specific object or situation.",
+    "home_remedies": "Practice exposure therapy and relaxation techniques.",
+    "precautions": "Avoid the phobia-triggering object or situation, and seek professional help."
+  },
+  {
+    "disease": "Bulimia Nervosa",
+    "symptoms": "Episodes of binge eating followed by self-induced vomiting or other compensatory behaviors.",
+    "home_remedies": "Seek professional help from a therapist and nutritionist.",
+    "precautions": "Develop a healthy relationship with food, and avoid dieting fads."
+  },
+  {
+    "disease": "Anorexia Nervosa",
+    "symptoms": "Refusal to maintain a healthy body weight, intense fear of gaining weight, and a distorted body image.",
+    "home_remedies": "Seek professional help from a therapist and nutritionist.",
+    "precautions": "Develop a positive body image and self-esteem, and seek help if you notice unhealthy eating behaviors."
+  },
+  {
+    "disease": "Binge Eating Disorder",
+    "symptoms": "Eating large amounts of food in a short period, often feeling a loss of control.",
+    "home_remedies": "Seek professional help from a therapist and nutritionist.",
+    "precautions": "Develop a healthy relationship with food, and practice mindful eating."
+  },
+  {
+    "disease": "Body Dysmorphic Disorder (BDD)",
+    "symptoms": "Preoccupation with a perceived flaw in physical appearance.",
+    "home_remedies": "Seek professional help from a therapist.",
+    "precautions": "Develop a positive self-image, and avoid comparing yourself to others."
+  },
+  {
+    "disease": "Tourette's Syndrome",
+    "symptoms": "Involuntary tics or vocalizations.",
+    "home_remedies": "Find a supportive community, and manage stress.",
+    "precautions": "Work with a doctor to find a treatment plan, and use relaxation techniques to help manage tics."
+  },
+  {
+    "disease": "ADHD (Attention-Deficit/Hyperactivity Disorder)",
+    "symptoms": "Difficulty focusing, hyperactivity, and impulsivity.",
+    "home_remedies": "Establish a consistent routine, and use organizational tools.",
+    "precautions": "Get regular physical activity, and maintain a healthy lifestyle."
+  },
+  {
+    "disease": "Autism Spectrum Disorder (ASD)",
+    "symptoms": "Difficulty with social interaction, communication, and repetitive behaviors.",
+    "home_remedies": "Follow a doctor's treatment plan, and seek professional help from a therapist.",
+    "precautions": "Create a structured and predictable environment."
+  },
+  {
+    "disease": "Alzheimer's Disease",
+    "symptoms": "Memory loss, confusion, and difficulty with everyday tasks.",
+    "home_remedies": "Engage in brain-stimulating activities, and maintain a social life.",
+    "precautions": "Create a safe and structured environment, and seek professional care and support."
+  },
+  {
+    "disease": "Dementia",
+    "symptoms": "Memory loss, communication difficulties, and impaired judgment.",
+    "home_remedies": "Engage in memory-enhancing activities, and maintain a social life.",
+    "precautions": "Simplify daily tasks, create a predictable routine, and seek professional care and support."
+  },
+  {
+    "disease": "Parkinson's Disease",
+    "symptoms": "Tremors, slow movement, and stiffness.",
+    "home_remedies": "Engage in regular physical therapy and exercise, and eat a healthy diet.",
+    "precautions": "Work with a healthcare team to create a comprehensive treatment plan, and make home modifications to prevent falls."
+  },
+  {
+    "disease": "Multiple Sclerosis (MS)",
+    "symptoms": "Numbness, tingling, and muscle weakness.",
+    "home_remedies": "Maintain a healthy diet and exercise regimen, and manage stress.",
+    "precautions": "Work with a medical team to create a personalized treatment plan."
+  },
+  {
+    "disease": "Narcolepsy",
+    "symptoms": "Excessive daytime sleepiness and sudden sleep attacks.",
+    "home_remedies": "Take short, scheduled naps, and maintain a regular sleep schedule.",
+    "precautions": "Avoid long drives and other activities where a sudden sleep attack could be dangerous."
+  },
+  {
+    "disease": "Sleep Apnea",
+    "symptoms": "Loud snoring, gasping for air during sleep, and feeling tired after a full night's sleep.",
+    "home_remedies": "Lose weight, sleep on your side, and avoid alcohol and sedatives before bed.",
+    "precautions": "Use a CPAP machine as prescribed, and avoid sleeping on your back."
+  },
+  {
+    "disease": "Chronic Fatigue Syndrome",
+    "symptoms": "Extreme fatigue not relieved by rest, post-exertional malaise.",
+    "home_remedies": "Pace your activities, prioritize rest, and maintain a consistent sleep schedule.",
+    "precautions": "Follow a healthy diet, manage stress, and seek professional medical guidance."
+  },
+  {
+    "disease": "Vertigo",
+    "symptoms": "A sensation of spinning or feeling off-balance.",
+    "home_remedies": "Lie down in a quiet, dark room, and avoid sudden head movements.",
+    "precautions": "Move slowly and deliberately, avoid triggers, and perform specific head maneuvers as advised by a doctor."
+  },
+  {
+    "disease": "Concussion",
+    "symptoms": "Headache, dizziness, confusion, and nausea after a head injury.",
+    "home_remedies": "Rest and avoid strenuous mental or physical activity.",
+    "precautions": "Wear a helmet during sports, use a seatbelt, and ensure your home is free of fall hazards."
+  },
+  {
+    "disease": "Heatstroke",
+    "symptoms": "High body temperature, hot, red skin, rapid pulse, and confusion.",
+    "home_remedies": "Move to a cool place, apply cold packs to the neck, armpits, and groin, and drink cool water.",
+    "precautions": "Limit physical activity during hot weather, stay hydrated, and wear loose, light-colored clothing."
+  },
+  {
+    "disease": "Hypothermia",
+    "symptoms": "Shivering, confusion, slow breathing, and cold skin.",
+    "home_remedies": "Move to a warm, dry location, remove wet clothing, and wrap the person in blankets.",
+    "precautions": "Wear layers of clothing in cold weather, stay dry, and avoid prolonged exposure to cold temperatures."
+  },
+  {
+    "disease": "Frostbite",
+    "symptoms": "Numbness, waxy-looking skin, and blistering on fingers, toes, nose, or ears.",
+    "home_remedies": "Gently rewarm the affected area with warm (not hot) water, and do not rub the area.",
+    "precautions": "Wear warm, insulated clothing, and protect exposed skin from cold and wind."
+  },
+  {
+    "disease": "Dehydration",
+    "symptoms": "Thirst, dry mouth, fatigue, and dark urine.",
+    "home_remedies": "Drink water or electrolyte-rich fluids, and eat hydrating foods like fruits and vegetables.",
+    "precautions": "Drink plenty of water throughout the day, especially during exercise or in hot weather."
+  },
+  {
+    "disease": "Obesity",
+    "symptoms": "Excessive body fat, leading to a higher risk of health problems.",
+    "home_remedies": "Adopt a healthy eating plan, and increase physical activity.",
+    "precautions": "Eat a balanced diet, control portion sizes, and get at least 150 minutes of moderate-intensity exercise per week."
+  },
+  {
+    "disease": "Malnutrition",
+    "symptoms": "Weight loss, fatigue, and a weakened immune system.",
+    "home_remedies": "Eat a balanced diet with a variety of fruits, vegetables, and lean protein.",
+    "precautions": "Maintain a healthy diet, and talk to a doctor or nutritionist if you are struggling to eat enough."
+  },
+  {
+    "disease": "Anemia (Iron-Deficiency)",
+    "symptoms": "Fatigue, weakness, pale skin, and shortness of breath.",
+    "home_remedies": "Eat a diet rich in iron (e.g., red meat, beans, leafy greens) and vitamin C to aid absorption.",
+    "precautions": "Eat a balanced diet with iron-rich foods, and consult a doctor if you have symptoms."
+  },
+  {
+    "disease": "Anemia (B12 Deficiency)",
+    "symptoms": "Fatigue, weakness, tingling in the hands and feet, and memory problems.",
+    "home_remedies": "Eat a diet rich in B12 (e.g., meat, fish, fortified cereals) or take a supplement.",
+    "precautions": "Maintain a balanced diet, and talk to your doctor about supplements if you are a vegetarian or vegan."
+  },
+  {
+    "disease": "Vitamin D Deficiency",
+    "symptoms": "Fatigue, bone pain, and muscle weakness.",
+    "home_remedies": "Get regular sun exposure, and eat foods rich in vitamin D (e.g., fatty fish, fortified milk).",
+    "precautions": "Get regular sun exposure, and talk to your doctor about supplements."
+  },
+  {
+    "disease": "Scurvy (Vitamin C Deficiency)",
+    "symptoms": "Fatigue, swollen gums, and joint pain.",
+    "home_remedies": "Eat a diet rich in vitamin C (e.g., citrus fruits, bell peppers, broccoli).",
+    "precautions": "Maintain a balanced diet with plenty of fruits and vegetables."
+  },
+  {
+    "disease": "Rickets (Vitamin D Deficiency in Children)",
+    "symptoms": "Soft bones, and skeletal deformities.",
+    "home_remedies": "Give children a vitamin D supplement, and ensure they get regular sun exposure.",
+    "precautions": "Give children a vitamin D supplement, and ensure they have a balanced diet."
+  },
+  {
+    "disease": "Osteoporosis",
+    "symptoms": "Bone weakness leading to fractures.",
+    "home_remedies": "Eat a diet rich in calcium and vitamin D, and engage in weight-bearing exercises.",
+    "precautions": "Quit smoking, limit alcohol, and prevent falls by removing household hazards."
+  },
+  {
+    "disease": "Hyperthyroidism",
+    "symptoms": "Weight loss, rapid heartbeat, nervousness, and sweating.",
+    "home_remedies": "Follow a doctor's medication plan, and avoid caffeine and stimulants.",
+    "precautions": "Maintain a balanced diet and get regular checkups to monitor thyroid hormone levels."
+  },
+  {
+    "disease": "Hypothyroidism",
+    "symptoms": "Fatigue, weight gain, feeling cold, and dry skin.",
+    "home_remedies": "Follow a doctor's medication plan, and eat a balanced diet.",
+    "precautions": "Maintain a healthy lifestyle and get regular checkups to monitor thyroid hormone levels."
+  },
+  {
+    "disease": "Type 1 Diabetes",
+    "symptoms": "Increased thirst, frequent urination, and unexplained weight loss.",
+    "home_remedies": "Monitor blood sugar levels, and follow a doctor's medication plan.",
+    "precautions": "There is no known way to prevent it, but management is key."
+  },
+  {
+    "disease": "Type 2 Diabetes",
+    "symptoms": "Increased thirst, frequent urination, fatigue, and blurry vision.",
+    "home_remedies": "Manage blood sugar with diet and exercise, and follow a healthcare provider's medication plan.",
+    "precautions": "Maintain a healthy weight, eat a balanced diet, and get regular physical activity."
+  },
+  {
+    "disease": "Metabolic Syndrome",
+    "symptoms": "Increased blood pressure, high blood sugar, excess body fat around the waist, and high cholesterol.",
+    "home_remedies": "Maintain a healthy weight, exercise regularly, and follow a balanced diet.",
+    "precautions": "Manage all risk factors, and get regular checkups."
+  },
+  {
+    "disease": "Obesity",
+    "symptoms": "Excessive body fat, leading to a higher risk of health problems.",
+    "home_remedies": "Adopt a healthy eating plan, and increase physical activity.",
+    "precautions": "Eat a balanced diet, control portion sizes, and get at least 150 minutes of moderate-intensity exercise per week."
+  },
+  {
+    "disease": "Malnutrition",
+    "symptoms": "Weight loss, fatigue, and a weakened immune system.",
+    "home_remedies": "Eat a balanced diet with a variety of fruits, vegetables, and lean protein.",
+    "precautions": "Maintain a healthy diet, and talk to a doctor or nutritionist if you are struggling to eat enough."
+  },
+  {
+    "disease": "Scurvy (Vitamin C Deficiency)",
+    "symptoms": "Fatigue, swollen gums, and joint pain.",
+    "home_remedies": "Eat a diet rich in vitamin C (e.g., citrus fruits, bell peppers, broccoli).",
+    "precautions": "Maintain a balanced diet with plenty of fruits and vegetables."
+  },
+  {
+    "disease": "Rickets (Vitamin D Deficiency in Children)",
+    "symptoms": "Soft bones, and skeletal deformities.",
+    "home_remedies": "Give children a vitamin D supplement, and ensure they get regular sun exposure.",
+    "precautions": "Give children a vitamin D supplement, and ensure they have a balanced diet."
+  },
+  {
+    "disease": "Pellagra (Niacin Deficiency)",
+    "symptoms": "Dermatitis, diarrhea, and dementia.",
+    "home_remedies": "Eat a diet rich in niacin (e.g., meat, fish, fortified cereals).",
+    "precautions": "Maintain a balanced diet."
+  },
+  {
+    "disease": "Beriberi (Thiamine Deficiency)",
+    "symptoms": "Fatigue, muscle weakness, and nerve damage.",
+    "home_remedies": "Eat a diet rich in thiamine (e.g., pork, fortified cereals, legumes).",
+    "precautions": "Maintain a balanced diet."
+  },
+  {
+    "disease": "Osteoporosis",
+    "symptoms": "Bone weakness leading to fractures.",
+    "home_remedies": "Eat a diet rich in calcium and vitamin D, and engage in weight-bearing exercises.",
+    "precautions": "Quit smoking, limit alcohol, and prevent falls by removing household hazards."
+  },
+  {
+    "disease": "Goiter",
+    "symptoms": "A swollen thyroid gland in the neck.",
+    "home_remedies": "Eat a diet rich in iodine (e.g., iodized salt, fish, dairy products).",
+    "precautions": "Maintain a balanced diet with adequate iodine intake."
+  },
+  {
+    "disease": "Cystic Fibrosis",
+    "symptoms": "Persistent cough with thick mucus, and frequent lung infections.",
+    "home_remedies": "Follow a treatment plan from a healthcare professional, and engage in regular physical activity.",
+    "precautions": "Work closely with a medical team, and practice good hygiene to prevent infections."
+  },
+  {
+    "disease": "Sickle Cell Anemia",
+    "symptoms": "Fatigue, pain episodes, and frequent infections.",
+    "home_remedies": "Drink plenty of water, and avoid extreme temperatures.",
+    "precautions": "Avoid triggers for pain episodes, and maintain a healthy lifestyle."
+  },
+  {
+    "disease": "Hemophilia",
+    "symptoms": "Excessive bleeding from even minor injuries.",
+    "home_remedies": "Avoid contact sports and activities that could cause injury.",
+    "precautions": "Carry a medical alert bracelet, and inform others of your condition."
+  },
+  {
+    "disease": "Thalassemia",
+    "symptoms": "Fatigue, pale skin, and slow growth.",
+    "home_remedies": "Follow a doctor's treatment plan, which may include blood transfusions.",
+    "precautions": "There is no known way to prevent it, but genetic counseling is available."
+  },
+  {
+    "disease": "G6PD Deficiency",
+    "symptoms": "Fatigue, pale skin, and jaundice (yellowing of the skin and eyes).",
+    "home_remedies": "Avoid fava beans, and certain medications.",
+    "precautions": "Avoid triggers for symptoms, and talk to your doctor about your condition."
+  },
+  {
+    "disease": "Celiac Disease",
+    "symptoms": "Digestive issues, bloating, abdominal pain, and fatigue after eating gluten.",
+    "home_remedies": "Follow a strict gluten-free diet.",
+    "precautions": "Read food labels carefully, and be aware of cross-contamination in kitchens."
+  },
+  {
+    "disease": "Lactose Intolerance",
+    "symptoms": "Bloating, gas, and diarrhea after consuming dairy products.",
+    "home_remedies": "Avoid or limit dairy products, or use a lactase enzyme supplement.",
+    "precautions": "Read food labels for hidden dairy, and try lactose-free alternatives."
+  },
+  {
+    "disease": "Huntington's Disease",
+    "symptoms": "Involuntary movements, mood swings, and cognitive decline.",
+    "home_remedies": "Follow a doctor's treatment plan, and get physical and occupational therapy.",
+    "precautions": "There is no known way to prevent it, but genetic counseling is available."
+  },
+  {
+    "disease": "Alzheimer's Disease",
+    "symptoms": "Memory loss, confusion, and difficulty with everyday tasks.",
+    "home_remedies": "Engage in brain-stimulating activities, and maintain a social life.",
+    "precautions": "Create a safe and structured environment, and seek professional care and support."
+  },
+  {
+    "disease": "Dementia",
+    "symptoms": "Memory loss, communication difficulties, and impaired judgment.",
+    "home_remedies": "Engage in memory-enhancing activities, and maintain a social life.",
+    "precautions": "Simplify daily tasks, create a predictable routine, and seek professional care and support."
+  },
+  {
+    "disease": "Parkinson's Disease",
+    "symptoms": "Tremors, slow movement, and stiffness.",
+    "home_remedies": "Engage in regular physical therapy and exercise, and eat a healthy diet.",
+    "precautions": "Work with a healthcare team to create a comprehensive treatment plan, and make home modifications to prevent falls."
+  },
+  {
+    "disease": "Multiple Sclerosis (MS)",
+    "symptoms": "Numbness, tingling, and muscle weakness.",
+    "home_remedies": "Maintain a healthy diet and exercise regimen, and manage stress.",
+    "precautions": "Work with a medical team to create a personalized treatment plan."
+  },
+  {
+    "disease": "Epilepsy",
+    "symptoms": "Recurrent, unprovoked seizures.",
+    "home_remedies": "Manage stress, get adequate sleep, and avoid alcohol.",
+    "precautions": "Take medication as prescribed, and avoid triggers if known."
+  },
+  {
+    "disease": "Narcolepsy",
+    "symptoms": "Excessive daytime sleepiness and sudden sleep attacks.",
+    "home_remedies": "Take short, scheduled naps, and maintain a regular sleep schedule.",
+    "precautions": "Avoid long drives and other activities where a sudden sleep attack could be dangerous."
+  },
+  {
+    "disease": "Tourette's Syndrome",
+    "symptoms": "Involuntary tics or vocalizations.",
+    "home_remedies": "Find a supportive community, and manage stress.",
+    "precautions": "Work with a doctor to find a treatment plan, and use relaxation techniques to help manage tics."
+  },
+  {
+    "disease": "OCD (Obsessive-Compulsive Disorder)",
+    "symptoms": "Unwanted, intrusive thoughts and repetitive behaviors.",
+    "home_remedies": "Practice mindfulness and deep breathing exercises, and engage in hobbies.",
+    "precautions": "Seek professional help from a therapist, and consider medication as a treatment option."
+  },
+  {
+    "disease": "PTSD (Post-Traumatic Stress Disorder)",
+    "symptoms": "Flashbacks, nightmares, and severe anxiety after a traumatic event.",
+    "home_remedies": "Seek professional therapy, find a support group, and practice relaxation techniques.",
+    "precautions": "Avoid triggers, build a strong support system, and practice self-care."
+  },
+  {
+    "disease": "Bipolar Disorder",
+    "symptoms": "Extreme mood swings, including emotional highs (mania) and lows (depression).",
+    "home_remedies": "Maintain a consistent sleep schedule, and manage stress.",
+    "precautions": "Work closely with a healthcare professional, and take medication as prescribed."
+  },
+  {
+    "disease": "Schizophrenia",
+    "symptoms": "Hallucinations, delusions, and disordered thinking.",
+    "home_remedies": "Follow a doctor's treatment plan, and maintain a stable routine.",
+    "precautions": "Seek professional help immediately if symptoms appear, and build a strong support system."
+  },
+  {
+    "disease": "Fibromyalgia",
+    "symptoms": "Widespread musculoskeletal pain, fatigue, sleep and memory problems.",
+    "home_remedies": "Regular, low-impact exercise, stress reduction techniques, and maintaining a regular sleep schedule.",
+    "precautions": "Pace your activities, find a support group, and explore alternative therapies like acupuncture or massage."
+  },
+  {
+    "disease": "Chronic Fatigue Syndrome",
+    "symptoms": "Extreme fatigue not relieved by rest, post-exertional malaise.",
+    "home_remedies": "Pace your activities, prioritize rest, and maintain a consistent sleep schedule.",
+    "precautions": "Follow a healthy diet, manage stress, and seek professional medical guidance."
+  },
+  {
+    "disease": "Irritable Bowel Syndrome (IBS)",
+    "symptoms": "Abdominal pain, cramping, bloating, and changes in bowel habits.",
+    "home_remedies": "Identify and avoid trigger foods, manage stress, and increase fiber intake gradually.",
+    "precautions": "Maintain a food diary to identify triggers, practice relaxation techniques, and stay physically active."
+  },
+  {
+    "disease": "Gout",
+    "symptoms": "Sudden, severe attacks of pain, swelling, and redness in a joint, often the big toe.",
+    "home_remedies": "Rest the affected joint, apply a cold compress, and drink plenty of water.",
+    "precautions": "Avoid foods high in purines (e.g., red meat, shellfish, alcohol), stay hydrated, and maintain a healthy weight."
+  },
+  {
+    "disease": "Lupus",
+    "symptoms": "Fatigue, joint pain, and a butterfly-shaped rash on the face.",
+    "home_remedies": "Avoid sun exposure, manage stress, and eat a balanced diet.",
+    "precautions": "Work with a healthcare professional to manage symptoms and avoid triggers."
+  },
+  {
+    "disease": "Rheumatoid Arthritis",
+    "symptoms": "Pain, swelling, and stiffness in the joints, often affecting both sides of the body.",
+    "home_remedies": "Gentle exercise, applying heat or cold, and using assistive devices.",
+    "precautions": "Eat an anti-inflammatory diet, manage stress, and avoid smoking."
+  },
+  {
+    "disease": "Osteoarthritis",
+    "symptoms": "Pain, stiffness, and loss of flexibility in a joint.",
+    "home_remedies": "Regular, gentle exercise, applying heat or cold, and maintaining a healthy weight.",
+    "precautions": "Stay active to strengthen muscles around joints, use proper form during exercise, and maintain a healthy weight."
+  },
+  {
+    "disease": "Ankylosing Spondylitis",
+    "symptoms": "Chronic back pain and stiffness, especially in the morning.",
+    "home_remedies": "Engage in regular exercise, and use a firm mattress.",
+    "precautions": "Maintain good posture, and perform gentle stretches to keep your spine flexible."
+  },
+  {
+    "disease": "Psoriatic Arthritis",
+    "symptoms": "Joint pain, stiffness, and swelling, often with psoriasis.",
+    "home_remedies": "Manage stress, and eat an anti-inflammatory diet.",
+    "precautions": "Work with a doctor to find a treatment plan, and avoid triggers if known."
+  },
+  {
+    "disease": "Juvenile Idiopathic Arthritis",
+    "symptoms": "Joint pain, swelling, and stiffness in a child under 16.",
+    "home_remedies": "Follow a doctor's treatment plan, and engage in physical and occupational therapy.",
+    "precautions": "There is no known way to prevent it, but early diagnosis and treatment are key."
+  },
+  {
+    "disease": "Scoliosis",
+    "symptoms": "Sideways curvature of the spine.",
+    "home_remedies": "Perform specific exercises and stretches to strengthen core muscles.",
+    "precautions": "Maintain good posture, and seek professional care from a physical therapist."
+  },
+  {
+    "disease": "Plantar Fasciitis",
+    "symptoms": "Stabbing pain in the heel of the foot, especially with the first steps in the morning.",
+    "home_remedies": "Stretch the calf muscles and foot, use arch supports, and apply ice to the affected area.",
+    "precautions": "Wear supportive shoes, avoid walking barefoot on hard surfaces, and maintain a healthy weight."
+  },
+  {
+    "disease": "Carpal Tunnel Syndrome",
+    "symptoms": "Numbness, tingling, or weakness in the hand and arm.",
+    "home_remedies": "Wear a wrist brace, perform gentle hand stretches, and take frequent breaks from repetitive hand motions.",
+    "precautions": "Practice good posture, use an ergonomic keyboard and mouse, and avoid repetitive wrist motions."
+  },
+  {
+    "disease": "Tendinitis",
+    "symptoms": "Pain and tenderness in a tendon, such as the elbow (tennis elbow) or shoulder (rotator cuff).",
+    "home_remedies": "Rest the affected tendon, apply ice, and use a brace or splint if necessary.",
+    "precautions": "Avoid repetitive movements, use proper form during exercise or sports, and warm up before activity."
+  },
+  {
+    "disease": "Bursitis",
+    "symptoms": "Pain and swelling around a joint, especially the shoulder, elbow, or hip.",
+    "home_remedies": "Rest the joint, apply ice, and avoid activities that aggravate the condition.",
+    "precautions": "Warm up before exercise, use proper technique during physical activity, and avoid prolonged pressure on a single joint."
+  },
+  {
+    "disease": "Sprains and Strains",
+    "symptoms": "Injury to a ligament or muscle, causing pain and swelling.",
+    "home_remedies": "Use the RICE method (Rest, Ice, Compression, Elevation).",
+    "precautions": "Warm up before exercise, use proper technique during physical activity, and wear supportive shoes."
+  },
+  {
+    "disease": "Bruises",
+    "symptoms": "Discolored skin from a ruptured blood vessel.",
+    "home_remedies": "Apply a cold compress to the area to reduce swelling, and elevate the bruised limb if possible.",
+    "precautions": "Be aware of your surroundings to prevent bumps and falls."
+  },
+  {
+    "disease": "Cuts and Scrapes",
+    "symptoms": "Break in the skin with minor bleeding.",
+    "home_remedies": "Clean the area with mild soap and water, apply a topical antibiotic ointment, and cover with a bandage.",
+    "precautions": "Wear appropriate protective gear, handle sharp objects carefully, and keep your surroundings clear of potential hazards."
+  },
+  {
+    "disease": "Burns",
+    "symptoms": "Red, painful skin, often with minor swelling or blistering.",
+    "home_remedies": "Immerse the affected area in cool water for 10-20 minutes, then cover with a sterile, non-stick dressing.",
+    "precautions": "Be cautious around hot surfaces, open flames, and electrical appliances. Keep a fire extinguisher in the kitchen."
+  },
+  {
+    "disease": "Sunburn",
+    "symptoms": "Red, painful skin after sun exposure, which may blister.",
+    "home_remedies": "Take a cool bath or shower, apply aloe vera gel or a moisturizing lotion, and drink plenty of water.",
+    "precautions": "Use broad-spectrum sunscreen with an SPF of 30 or higher, wear protective clothing, and seek shade, especially between 10 a.m. and 4 p.m."
+  },
+  {
+    "disease": "Heat Exhaustion",
+    "symptoms": "Dizziness, heavy sweating, a rapid pulse, and cool, moist skin.",
+    "home_remedies": "Move to a cool place, lie down, and drink cool, nonalcoholic beverages.",
+    "precautions": "Drink plenty of fluids, and avoid strenuous activity during the hottest part of the day."
+  },
+  {
+    "disease": "Heatstroke",
+    "symptoms": "High body temperature, hot, red skin, rapid pulse, and confusion.",
+    "home_remedies": "Move to a cool place, apply cold packs to the neck, armpits, and groin, and drink cool water.",
+    "precautions": "Limit physical activity during hot weather, stay hydrated, and wear loose, light-colored clothing."
+  },
+  {
+    "disease": "Frostbite",
+    "symptoms": "Numbness, waxy-looking skin, and blistering on fingers, toes, nose, or ears.",
+    "home_remedies": "Gently rewarm the affected area with warm (not hot) water, and do not rub the area.",
+    "precautions": "Wear warm, insulated clothing, and protect exposed skin from cold and wind."
+  },
+  {
+    "disease": "Hypothermia",
+    "symptoms": "Shivering, confusion, slow breathing, and cold skin.",
+    "home_remedies": "Move to a warm, dry location, remove wet clothing, and wrap the person in blankets.",
+    "precautions": "Wear layers of clothing in cold weather, stay dry, and avoid prolonged exposure to cold temperatures."
+  },
+  {
+    "disease": "Dehydration",
+    "symptoms": "Thirst, dry mouth, fatigue, and dark urine.",
+    "home_remedies": "Drink water or electrolyte-rich fluids, and eat hydrating foods like fruits and vegetables.",
+    "precautions": "Drink plenty of water throughout the day, especially during exercise or in hot weather."
+  }
+  
+] 

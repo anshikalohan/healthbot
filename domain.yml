@@ -1,0 +1,70 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - select_language
+  - login
+  - guest_continue
+  - report_symptoms
+  - ask_disease_info
+  - emergency_help
+  - nearby_healthcare
+  - get_diet
+  - daily_health_habits
+  - out_of_scope
+  - financial_aid
+  - health_insurance_info
+
+entities:
+  - language
+  - symptom
+  - disease
+
+slots:
+  language:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: language
+  disease:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: disease
+
+responses:
+  utter_greet:
+    - text: "Hello! I'm your health assistant."
+  utter_ask_language:
+    - text: "Please choose your language:\n English\n हिंदी (Hindi)"
+  utter_ask_user_type:
+    - text: "Are you a registered user or would you like to continue as a guest?\n1. Login (Registered User)\n2. Continue as Guest"
+  utter_login:
+    - text: "Please log in to access your personalized health information."
+  utter_guest:
+    - text: "Welcome! You're continuing as a guest. Some features may be limited."
+  utter_goodbye:
+    - text: "Goodbye! Take care of your health!"
+  utter_out_of_scope:
+    - text: "I'm sorry, that's outside my area of expertise. I can help with health-related questions."
+
+actions:
+  - action_set_language
+  - action_ask_user_type
+  - action_report_symptoms
+  - action_get_disease_info
+  - action_emergency_contact
+  - action_nearby_healthcare
+  - action_healthy_diet_routine
+  - action_daily_health_habits
+  - action_financial_aid
+  - action_health_insurance_info
+ 
+ 
+
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true
+

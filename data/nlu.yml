@@ -1,0 +1,162 @@
+version: "3.1"
+
+nlu:
+- intent: greet
+  examples: |
+    - hey
+    - hello
+    - hi
+    - hello there
+    - good morning
+    - good evening
+    - hey there
+    - lets go
+    - नमस्ते
+    - नमस्कार
+    - नमस्ते जी
+    - हाय
+
+- intent: goodbye
+  examples: |
+    - bye
+    - goodbye
+    - see you around
+    - see you later
+    - talk to you later
+    - अलविदा
+    - फिर मिलेंगे
+    - बाय
+
+- intent: select_language
+  examples: |
+    - /select_language{"language": "english"}
+    - i want to use [english](language)
+    - /select_language{"language": "hindi"}
+    - i want to use [hindi](language)
+    - [हिंदी](language)
+
+- intent: login
+  examples: |
+    - /login
+    - I want to login
+    - I'm a registered user
+    - Sign in
+    - लॉग इन
+
+- intent: guest_continue
+  examples: |
+    - /guest_continue
+    - Continue as a guest
+    - guest user
+    - अतिथि के रूप में जारी रखें
+
+- intent: report_symptoms
+  examples: |
+    - I have a [fever](symptom)
+    - I'm experiencing [headache](symptom) and [nausea](symptom)
+    - I have a [sore throat](symptom) and a [runny nose](symptom)
+    - I'm [coughing](symptom) a lot
+    - I've been feeling [fatigued](symptom)
+    - My symptoms are [chills](symptom) and [body ache](symptom)
+    - I have [diarrhea](symptom)
+    - I have a [high fever](symptom) and a [persistent cough](symptom)
+    - मुझे [बुखार](symptom) है
+    - मुझे [सिरदर्द](symptom) और [मतली](symptom) हो रही है
+    - मेरे [गले में खराश](symptom) है और [नाक बह](symptom) रही है
+    - मुझे बहुत [खांसी](symptom) हो रही है
+    - मुझे [थकान](symptom) महसूस हो रही है
+    - मेरे लक्षण [ठंड लगना](symptom) और [शरीर में दर्द](symptom) हैं
+
+- intent: ask_disease_info
+  examples: |
+    - What is [malaria](disease)?
+    - Tell me about [diabetes](disease)
+    - Can you give me information on [dengue](disease)?
+    - I want to know about the [common cold](disease)
+    - Explain [hypertension](disease)
+    - What are the symptoms of [jaundice](disease)?
+    - [मलेरिया](disease) क्या है?
+    - मुझे [मधुमेह](disease) के बारे में बताएं
+    - क्या आप मुझे [डेंगू](disease) के बारे में जानकारी दे सकते हैं?
+    - मैं [सामान्य सर्दी](disease) के बारे में जानना चाहता हूं
+    - [उच्च रक्तचाप](disease) के बारे में बताएं
+
+- intent: emergency_help
+  examples: |
+    - I need help
+    - emergency
+    - emergency contacts
+    - what's the ambulance number?
+    - I have a medical emergency
+    - मुझे मदद चाहिए
+    - आपातकालीन
+    - आपातकालीन संपर्क
+    - एम्बुलेंस का नंबर क्या है?
+
+- intent: nearby_healthcare
+  examples: |
+    - Find hospitals near me
+    - Are there any clinics nearby?
+    - I need to find a hospital
+    - Where is the nearest healthcare center?
+    - hospitals in Jaipur
+    - मेरे आस-पास के अस्पताल खोजें
+    - क्या आस-पास कोई क्लिनिक है?
+    - मुझे एक अस्पताल खोजने की जरूरत है
+    - निकटतम स्वास्थ्य केंद्र कहां है?
+
+- intent: get_diet
+  examples: |
+    - What should I eat to be healthy?
+    - Give me a healthy diet routine
+    - Can you suggest a diet plan?
+    - I need diet advice
+    - स्वस्थ रहने के लिए मुझे क्या खाना चाहिए?
+    - मुझे एक स्वस्थ आहार दिनचर्या दें
+    - क्या आप एक आहार योजना सुझा सकते हैं?
+
+- intent: daily_health_habits
+  examples: |
+    - What are some good daily habits for health?
+    - Tell me about healthy habits
+    - How can I stay healthy every day?
+    - daily health tips
+    - स्वास्थ्य के लिए कुछ अच्छी दैनिक आदतें क्या हैं?
+    - मुझे स्वस्थ आदतों के बारे में बताएं
+    - मैं हर दिन स्वस्थ कैसे रह सकता हूं?
+
+- intent: out_of_scope
+  examples: |
+    - what's the weather today?
+    - can you order food for me?
+    - tell me a joke
+    - who won the cricket match?
+    - play a song
+    - आज मौसम कैसा है?
+    - क्या तुम मेरे लिए खाना ऑर्डर कर सकते हो?
+    - एक चुटकुला सुनाओ
+    - क्रिकेट मैच कौन जीता?
+
+- intent: financial_aid
+  examples: |
+    - I need financial aid
+    - I am poor
+    - Can I get government support?
+    - Help me with financial assistance
+    - I can't afford treatment
+    - मुझे वित्तीय सहायता की आवश्यकता है
+    - मैं गरीब हूँ
+    - क्या मुझे सरकारी समर्थन मिल सकता है?
+    - मुझे वित्तीय सहायता में मदद करें
+    - मैं इलाज का खर्च नहीं उठा सकता
+
+- intent: health_insurance_info
+  examples: |
+    - Which health insurance companies are there?
+    - Tell me about health insurance options
+    - I want health insurance
+    - List health insurance providers
+    - How can I get medical coverage?
+    - मुझे स्वास्थ्य बीमा के बारे में बताएं
+    - मैं स्वास्थ्य बीमा चाहता हूँ
+    - मुझे चिकित्सा कवरेज कैसे मिल सकती है?

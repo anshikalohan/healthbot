@@ -1,0 +1,86 @@
+version: "3.1"
+
+stories:
+
+- story: User greets and selects language
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - action: utter_ask_language
+  - intent: select_language
+    user: "English"
+  - action: action_set_language
+  - action: utter_ask_user_type
+
+- story: Guest reports symptoms
+  steps:
+  - intent: guest_continue
+  - action: utter_guest
+  - intent: report_symptoms
+  - action: action_report_symptoms
+  - intent: goodbye
+  - action: utter_goodbye
+
+- story: Logged-in user reports symptoms
+  steps:
+  - intent: login
+  - action: utter_login
+  - intent: report_symptoms
+  - action: action_report_symptoms
+  - intent: goodbye
+  - action: utter_goodbye
+
+- story: User asks about a specific disease
+  steps:
+  - intent: guest_continue
+  - action: utter_guest
+  - intent: ask_disease_info
+    entities:
+    - disease: "malaria"
+  - action: action_get_disease_info
+
+- story: User finds nearby healthcare
+  steps:
+  - intent: login
+  - action: utter_login
+  - intent: nearby_healthcare
+  - action: action_nearby_healthcare
+
+- story: User asks for diet advice
+  steps:
+  - intent: guest_continue
+  - action: utter_guest
+  - intent: get_diet
+  - action: action_healthy_diet_routine
+
+- story: User asks for daily habits
+  steps:
+  - intent: login
+  - action: utter_login
+  - intent: daily_health_habits
+  - action: action_daily_health_habits
+
+- story: User asks for emergency help
+  steps:
+  - intent: emergency_help
+  - action: action_emergency_contact
+
+- story: User reports symptoms then asks for details
+  steps:
+  - intent: report_symptoms
+    entities:
+      - symptom: "fever and chills"
+  - action: action_report_symptoms
+  - intent: ask_disease_info
+    entities:
+      - disease: "dengue"
+  - action: action_get_disease_info
+
+- story: User goes out of scope then recovers
+  steps:
+  - intent: guest_continue
+  - action: utter_guest
+  - intent: out_of_scope
+  - action: utter_out_of_scope
+  - intent: nearby_healthcare
+  - action: action_nearby_healthcare
